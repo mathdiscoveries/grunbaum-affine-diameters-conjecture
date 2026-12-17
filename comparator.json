@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter",
+    "GrunbaumAffineDiametersConjecture.theoremA",
+    "GrunbaumAffineDiametersConjecture.grunbaumConjecture3",
+    "GrunbaumAffineDiametersConjecture.theoremB_local",
+    "GrunbaumAffineDiametersConjecture.theoremB",
+    "GrunbaumAffineDiametersConjecture.grunbaumConjecture4"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

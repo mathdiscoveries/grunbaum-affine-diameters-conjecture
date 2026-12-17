@@ -1,0 +1,50 @@
+# Four Affine Diameters at a Minkowski Center and Five Near It
+
+Lean 4.35 + Mathlib formalization packaged for the Palomar Registry.
+
+- **Author / Maintainer:** Tyler B. Hughes
+- **Companion page:** https://mathdiscoveries.org/results/grunbaum-affine-diameters-conjecture
+- **License:** Apache-2.0
+
+## Scope and Coverage
+
+This repository packages the `GrunbaumAffineDiametersConjecture` Lean 4.35 + Mathlib library (`2` core theorems — `theoremA` and `theoremB_local` — plus `4` supporting statements: Minkowski center existence and the global and dimensional corollaries, giving `6` of `6` tracked interfaces proved unconditionally in pure-kernel Lean 4, `0` external barriers; zero `sorry` in `Solution.lean` and the audited proof library, zero `native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only; `Challenge.lean` intentionally holds the `6` Palomar Comparator `sorry` placeholders):
+
+1. `exists_minkowskiCenter` (C1): Every compact convex body $K \subset \mathbb{R}^d$ with nonempty interior admits a Minkowski center $p \in K$.
+2. `theoremA` (C2, Theorem A): For every $d \ge 3$, every convex body $K \subset \mathbb{R}^d$, and every Minkowski center $p$ of $K$, $p \in \operatorname{int} K$ and $p$ lies on at least $4$ distinct affine diameters.
+3. `grunbaumConjecture3` (C3): Grünbaum's interior-point affine diameters conjecture holds for $d = 3$.
+4. `theoremB_local` (C4, Theorem B local): For every $d \ge 3$, every convex body $K \subset \mathbb{R}^d$, every Minkowski center $p$ of $K$, and every open neighborhood $U \ni p$, there exists $q \in U \cap \operatorname{int} K$ lying on at least $5$ distinct affine diameters.
+5. `theoremB` (C5, Theorem B): For every $d \ge 3$ and every convex body $K \subset \mathbb{R}^d$, there exists $q \in \operatorname{int} K$ lying on at least $5$ distinct affine diameters.
+6. `grunbaumConjecture4` (C6): Grünbaum's interior-point affine diameters conjecture holds for $d = 4$.
+
+The general conjecture for $d \ge 5$ remains open and is not claimed.
+
+## Prior Work
+
+- B. Grünbaum, *Measures of symmetry for convex sets*, in *Convexity*, Proc. Sympos. Pure Math. **7** (1963), Section 6.5 (origin of the affine-diameters conjecture, cited via Karasev arXiv:1106.6176 Remark 2.5; original 1963 volume not consulted directly).
+- V. L. Klee, *The Critical Set of a Convex Body*, Amer. J. Math. **75** (1953), 178, doi:10.2307/2372627 (https://doi.org/10.2307/2372627; critical set and $r > d - 1 \Rightarrow \ge d + 1$ implication summarized in the Guo–Toth 2018 abstract; Crossref metadata verified, original 1953 text unread).
+- V. P. Soltan and M. C. Nguyen, *On Grünbaum's problem on affine diameters*, Soobshch. Akad. Nauk Gruz. SSR **132** (1988), no. 1, 33–35, Zbl 0674.52002 (https://zbmath.org/4103862; unrestricted general-body continuum-or-three-diameters alternative; zbMATH Open review verified, original article unread). Its proof, read as reproduced in Soltan's 2005 survey (Result 6.3, p. 55), is the source of the persistence of the maximizing diameters used in Step 5 of the paper.
+- H. Martini and V. Soltan, *A theorem on affine diameters of convex polytopes*, Acta Sci. Math. (Szeged) **69** (2003), nos. 1–2, 431–440, [Zbl 1049.52003](https://zbmath.org/2099000). [Theorem 1](https://www.acta.hu/download.phtml?id=2728#page=2) assumes that every point of the polytope lies on only finitely many affine diameters. The set of points on an even number then has measure zero. Pages 431–432 were read for this comparison.
+- V. Soltan, *Affine diameters of convex bodies—a survey*, Expo. Math. **23** (2005), 47–63, doi:10.1016/j.exmath.2005.01.019 (https://doi.org/10.1016/j.exmath.2005.01.019; Sections 1 and 5–6 and the reference list read in full text). Problem 6.2 (Grünbaum's question listed as open); Section 5 and Result 5.3 (Klee's bound $m \ge r + 1$ and three affine diameters at a critical point, pp. 53–54); the p. 54 example of a critical point dividing exactly three chords in the critical ratio, of which the paper's bipyramid is the $d = 3$ case; Result 6.3 with proof (Soltan–Nguyên alternative and persistence argument, p. 55); Problem 6.4 (p. 56).
+- M. H. Nguyên, Ph.D. thesis, State University of Moldova, 1990 (in Russian), as reported in Soltan's 2005 survey (p. 56, reference [60]): every convex $d$-polytope has a continuum of points each on at least five affine diameters. The thesis itself was not read; the paper uses the report only for $d \ge 3$, as a comparison for polytopes.
+- V. V. Makeev, *A kinematic formula for affine diameters and affine medians of a convex set*, J. Math. Sci. **119** (2004), 257–259, doi:10.1023/B:JOTH.0000008767.34024.40 (transl. from Zap. Nauchn. Sem. POMI **280** (2001), 234–238, https://www.mathnet.ru/eng/znsl1482, Theorem 1.1(1); $C^2$ positively curved case).
+- V. V. Makeev, *On affine diameters and chords of convex compacta*, J. Math. Sci. **131** (2005), no. 1, 5401–5405, doi:10.1007/s10958-005-0413-7 (transl. from Zap. Nauchn. Sem. POMI **299** (2003), https://www.mathnet.ru/eng/znsl1127; Theorem 3, chords of a fixed-point-free boundary involution cover the interior; gives no more than three affine diameters through one point of a general body in $\mathbb{R}^3$).
+- R. N. Karasev, *Geometric coincidence results from multiplicity of continuous maps*, arXiv:1106.6176 (https://arxiv.org/abs/1106.6176; Remark 2.5 and Theorem 2.4 for strictly convex bodies).
+- I. Bárány, D. Hug, and R. Schneider, *Affine diameters of convex bodies*, Proc. Amer. Math. Soc. (2016), arXiv:1403.7158 (https://arxiv.org/abs/1403.7158; affine diameter definition and average counts for polytopes).
+- Q. Guo and G. Toth, *Dual mean Minkowski measures and the Grünbaum conjecture for affine diameters*, Pacific J. Math. **292** (2018), doi:10.2140/pjm.2018.292.117 (https://doi.org/10.2140/pjm.2018.292.117; abstract reviewed in prior-work log, full journal text not consulted).
+
+## Build and Check
+
+```bash
+lake build
+lake env lean GrunbaumAffineDiametersConjecture/Verify.lean
+lake env lean GrunbaumAffineDiametersConjecture/Sanity.lean
+```
+
+`lake build` compiles the default Lake targets (`GrunbaumAffineDiametersConjecture`, `Challenge`, and `Solution`). `Verify.lean` prints axioms for the `28` explicitly listed declarations (`6` compared theorems and `22` `Sanity.lean` declarations), and independent `Challenge`/`Solution` equivalence checking runs via the external Palomar Comparator against `comparator.json` after submission.
+
+## Provenance and Review Status
+
+Generated and checked by AI systems. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline after submission.
+
+Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.

@@ -1,0 +1,1950 @@
+{
+  "status": "PASS",
+  "verify_file": "GrunbaumAffineDiametersConjecture/Verify.lean",
+  "declarations_verified": 28,
+  "axioms_stdout_sha256": "408e5d187cca2dc88d76bdacedec4a71b03edef3b23593b243ac6b620f93b563",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 56,
+      "kind": "junk_value_api",
+      "declaration": "GrunbaumAffineDiametersConjecture.Conjecture",
+      "api": ".encard",
+      "snippet": "∃ p ∈ interior K, ((d + 1 : ℕ) : ℕ∞) ≤ {S ∈ affineDiameters K | p ∈ S}.encard",
+      "details": [
+        ".encard",
+        "Set.encard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 45,
+      "kind": "nat_truncating_sub",
+      "declaration": "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio",
+      "snippet": "p ∈ K ∧ 1 ≤ r ∧ ∀ x ∈ K, ∃ y ∈ K, x - p = (-r) • (y - p)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 72,
+      "kind": "junk_value_api",
+      "declaration": "GrunbaumAffineDiametersConjecture.theoremA",
+      "api": ".encard",
+      "snippet": "p ∈ interior K ∧ ((4 : ℕ) : ℕ∞) ≤ {S ∈ affineDiameters K | p ∈ S}.encard",
+      "details": [
+        ".encard",
+        "Set.encard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 87,
+      "kind": "junk_value_api",
+      "declaration": "GrunbaumAffineDiametersConjecture.theoremB",
+      "api": ".encard",
+      "snippet": "∃ q ∈ interior K, ((5 : ℕ) : ℕ∞) ≤ {S ∈ affineDiameters K | q ∈ S}.encard",
+      "details": [
+        ".encard",
+        "Set.encard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 82,
+      "kind": "junk_value_api",
+      "declaration": "GrunbaumAffineDiametersConjecture.theoremB_local",
+      "api": ".encard",
+      "snippet": "∃ q ∈ U ∩ interior K, ((5 : ℕ) : ℕ∞) ≤ {S ∈ affineDiameters K | q ∈ S}.encard",
+      "details": [
+        ".encard",
+        "Set.encard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 6,
+    "exact_lean_claims": 6,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 6,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": "∀ {d : Nat} (K : Set (GrunbaumAffineDiametersConjecture.E d)),   GrunbaumAffineDiametersConjecture.IsConvexBody K →     Exists fun p => GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p",
+      "GrunbaumAffineDiametersConjecture.theoremA": "∀ (d : Nat),   instLENat.le 3 d →     ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)),       GrunbaumAffineDiametersConjecture.IsConvexBody K →         ∀ (p : GrunbaumAffineDiametersConjecture.E d),           GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p →             And (Set.instMembership.mem (interior K) p)               (instLEENat.le (Nat.cast 4)                 (Set.ofPred fun S =>                     And (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters K) S)                       (Set.instMembership.mem S p)).encard)",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3",
+      "GrunbaumAffineDiametersConjecture.theoremB_local": "∀ (d : Nat),   instLENat.le 3 d →     ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)),       GrunbaumAffineDiametersConjecture.IsConvexBody K →         ∀ (p : GrunbaumAffineDiametersConjecture.E d),           GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p →             ∀ (U : Set (GrunbaumAffineDiametersConjecture.E d)),               IsOpen U →                 Set.instMembership.mem U p →                   Exists fun q =>                     And (Set.instMembership.mem (Set.instInter.inter U (interior K)) q)                       (instLEENat.le (Nat.cast 5)                         (Set.ofPred fun S =>                             And (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters K) S)                               (Set.instMembership.mem S q)).encard)",
+      "GrunbaumAffineDiametersConjecture.theoremB": "∀ (d : Nat),   instLENat.le 3 d →     ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)),       GrunbaumAffineDiametersConjecture.IsConvexBody K →         Exists fun q =>           And (Set.instMembership.mem (interior K) q)             (instLEENat.le (Nat.cast 5)               (Set.ofPred fun S =>                   And (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters K) S)                     (Set.instMembership.mem S q)).encard)",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4",
+      "GrunbaumAffineDiametersConjecture.isAffineDiameter_iff_unit_normal": "∀ {d : Nat} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d},   Iff (GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b)     (And (Set.instMembership.mem K a)       (And (Set.instMembership.mem K b)         (Exists fun u =>           And (Eq ((PiLp.instNorm 2 fun x => Real).norm u) 1)             (And               (Real.instLT.lt ((PiLp.innerProductSpace fun x => Real).inner Real u b)                 ((PiLp.innerProductSpace fun x => Real).inner Real u a))               (∀ (x : GrunbaumAffineDiametersConjecture.E d),                 Set.instMembership.mem K x →                   And                     (Real.instLE.le ((PiLp.innerProductSpace fun x => Real).inner Real u b)                       ((PiLp.innerProductSpace fun x => Real).inner Real u x))                     (Real.instLE.le ((PiLp.innerProductSpace fun x => Real).inner Real u x)                       ((PiLp.innerProductSpace fun x => Real).inner Real u a)))))))",
+      "GrunbaumAffineDiametersConjecture.isAffineDiameter_comm": "∀ {d : Nat} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d},   Iff (GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b)     (GrunbaumAffineDiametersConjecture.IsAffineDiameter K b a)",
+      "GrunbaumAffineDiametersConjecture.IsAffineDiameter.ne": "∀ {d : Nat} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d},   GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b → Ne a b",
+      "GrunbaumAffineDiametersConjecture.isConvexBody_closedBall": "∀ {d : Nat}, GrunbaumAffineDiametersConjecture.IsConvexBody (Metric.closedBall 0 1)",
+      "GrunbaumAffineDiametersConjecture.isMinkowskiRatio_closedBall_zero": "∀ {d : Nat}, GrunbaumAffineDiametersConjecture.IsMinkowskiRatio (Metric.closedBall 0 1) 0 1",
+      "GrunbaumAffineDiametersConjecture.isMinkowskiCenter_closedBall": "∀ {d : Nat}, GrunbaumAffineDiametersConjecture.IsMinkowskiCenter (Metric.closedBall 0 1) 0",
+      "GrunbaumAffineDiametersConjecture.isAffineDiameter_closedBall": "∀ {d : Nat} {v : GrunbaumAffineDiametersConjecture.E d},   Eq ((PiLp.instNorm 2 fun x => Real).norm v) 1 →     GrunbaumAffineDiametersConjecture.IsAffineDiameter (Metric.closedBall 0 1) v       (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg v)",
+      "GrunbaumAffineDiametersConjecture.segment_mem_diametersThrough_zero": "∀ {d : Nat} {v : GrunbaumAffineDiametersConjecture.E d},   Eq ((PiLp.instNorm 2 fun x => Real).norm v) 1 →     Set.instMembership.mem       (Set.ofPred fun S =>         And (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters (Metric.closedBall 0 1)) S)           (Set.instMembership.mem S 0))       (segment Real v (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg v))",
+      "GrunbaumAffineDiametersConjecture.conjecture2_conclusion_closedBall": "instLEENat.le (instHAdd.hAdd 2 1).cast   (Set.ofPred fun S =>       And (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters (Metric.closedBall 0 1)) S)         (Set.instMembership.mem S 0)).encard",
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter_nonvacuous": "Exists fun d => Exists fun K => Exists fun x => True",
+      "GrunbaumAffineDiametersConjecture.theoremA_nonvacuous": "Exists fun d => Exists fun x => Exists fun K => Exists fun x => Exists fun p => Exists fun x => True",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3_nonvacuous": "Exists fun K => Exists fun x => True",
+      "GrunbaumAffineDiametersConjecture.theoremB_local_nonvacuous": "Exists fun d =>   Exists fun x =>     Exists fun K => Exists fun x => Exists fun p => Exists fun x => Exists fun U => Exists fun x => Exists fun x => True",
+      "GrunbaumAffineDiametersConjecture.theoremB_nonvacuous": "Exists fun d => Exists fun x => Exists fun K => Exists fun x => True",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4_nonvacuous": "Exists fun K => Exists fun x => True",
+      "GrunbaumAffineDiametersConjecture.not_isConvexBody_empty": "∀ {d : Nat}, Not (GrunbaumAffineDiametersConjecture.IsConvexBody Set.instEmptyCollection.emptyCollection)",
+      "GrunbaumAffineDiametersConjecture.not_isAffineDiameter_self": "∀ {d : Nat} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a : GrunbaumAffineDiametersConjecture.E d},   Not (GrunbaumAffineDiametersConjecture.IsAffineDiameter K a a)",
+      "GrunbaumAffineDiametersConjecture.not_isMinkowskiRatio_lt_one": "∀ {d : Nat} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {p : GrunbaumAffineDiametersConjecture.E d} {r : Real},   Real.instLT.lt r 1 → Not (GrunbaumAffineDiametersConjecture.IsMinkowskiRatio K p r)",
+      "GrunbaumAffineDiametersConjecture.not_isMinkowskiCenter_empty": "∀ {d : Nat}, Not (GrunbaumAffineDiametersConjecture.IsMinkowskiCenter Set.instEmptyCollection.emptyCollection 0)",
+      "GrunbaumAffineDiametersConjecture.not_mem_affineDiameters_empty": "∀ {d : Nat} {S : Set (GrunbaumAffineDiametersConjecture.E d)},   Not     (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters Set.instEmptyCollection.emptyCollection)       S)",
+      "GrunbaumAffineDiametersConjecture.conjecture_three_holds": "GrunbaumAffineDiametersConjecture.Conjecture 3",
+      "GrunbaumAffineDiametersConjecture.not_conjecture_zero": "Not (GrunbaumAffineDiametersConjecture.Conjecture 0)"
+    },
+    "verify_axiom_queries_count": 28,
+    "trusted_definition_surface": [
+      "GrunbaumAffineDiametersConjecture.Conjecture (GrunbaumAffineDiametersConjecture.Spec)",
+      "GrunbaumAffineDiametersConjecture.E (GrunbaumAffineDiametersConjecture.Spec)",
+      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3 (GrunbaumAffineDiametersConjecture.Spec)",
+      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4 (GrunbaumAffineDiametersConjecture.Spec)",
+      "GrunbaumAffineDiametersConjecture.IsAffineDiameter (GrunbaumAffineDiametersConjecture.Spec)",
+      "GrunbaumAffineDiametersConjecture.IsConvexBody (GrunbaumAffineDiametersConjecture.Spec)",
+      "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter (GrunbaumAffineDiametersConjecture.Spec)",
+      "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio (GrunbaumAffineDiametersConjecture.Spec)",
+      "GrunbaumAffineDiametersConjecture.affineDiameters (GrunbaumAffineDiametersConjecture.Spec)"
+    ],
+    "custom_definition_count": 9,
+    "spec_comparator_checked": 15,
+    "spec_comparator_theorems_checked": 6,
+    "spec_comparator_definitions_checked": 9,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": "∀ {d : ℕ} (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∃ (p : GrunbaumAffineDiametersConjecture.E d), GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p",
+      "GrunbaumAffineDiametersConjecture.theoremA": "∀ (d : ℕ), 3 ≤ d → ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∀ (p : GrunbaumAffineDiametersConjecture.E d), GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p → p ∈ interior K ∧ ↑4 ≤ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ p ∈ S}.encard",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3",
+      "GrunbaumAffineDiametersConjecture.theoremB_local": "∀ (d : ℕ), 3 ≤ d → ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∀ (p : GrunbaumAffineDiametersConjecture.E d), GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p → ∀ (U : Set (GrunbaumAffineDiametersConjecture.E d)), IsOpen U → p ∈ U → ∃ q ∈ U ∩ interior K, ↑5 ≤ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ q ∈ S}.encard",
+      "GrunbaumAffineDiametersConjecture.theoremB": "∀ (d : ℕ), 3 ≤ d → ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∃ q ∈ interior K, ↑5 ≤ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ q ∈ S}.encard",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4"
+    },
+    "statement_sha256": {
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": "bb2c648d90f74b8695a2c6c29a6af3ad6696c8ec3fc64405920a242ad213d909",
+      "GrunbaumAffineDiametersConjecture.theoremA": "cc972b693ff121c42527faa81e2013fbc0413b9514cda9d58a64c3042d901a4b",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": "ae8582f5ccb811b2f044761fdb40754e65210f80b0de8b61fdb507b2f480cdcc",
+      "GrunbaumAffineDiametersConjecture.theoremB_local": "2a3e97baa73d691a91b045af73125afd49199054420b77781086c72adae4180f",
+      "GrunbaumAffineDiametersConjecture.theoremB": "1823bba4250cbdf99c6661aea650652c717e55f5c599d4e4130994a6082a0aa6",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": "a7bcdaa8cf7250e574b6bc9eeb07ca0425e10a106d7b4163928829ff043d3915"
+    },
+    "binders": {
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": 3,
+      "GrunbaumAffineDiametersConjecture.theoremA": 6,
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": 2,
+      "GrunbaumAffineDiametersConjecture.theoremB_local": 9,
+      "GrunbaumAffineDiametersConjecture.theoremB": 4,
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": 2
+    },
+    "witness_coverage": {
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": "required",
+      "GrunbaumAffineDiametersConjecture.theoremA": "required",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": "required",
+      "GrunbaumAffineDiametersConjecture.theoremB_local": "required",
+      "GrunbaumAffineDiametersConjecture.theoremB": "required",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": "required"
+    },
+    "nonvacuity": {
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": "∃ (d : ℕ) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True",
+      "GrunbaumAffineDiametersConjecture.theoremA": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K) (p : GrunbaumAffineDiametersConjecture.E d) (_ : GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p), True",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": "∃ (K : Set (GrunbaumAffineDiametersConjecture.E 3)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True",
+      "GrunbaumAffineDiametersConjecture.theoremB_local": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K) (p : GrunbaumAffineDiametersConjecture.E d) (_ : GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p) (U : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : IsOpen U) (_ : p ∈ U), True",
+      "GrunbaumAffineDiametersConjecture.theoremB": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": "∃ (K : Set (GrunbaumAffineDiametersConjecture.E 4)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True"
+    },
+    "witnesses": {
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": [
+        "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter_nonvacuous"
+      ],
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": [
+        "GrunbaumAffineDiametersConjecture.grunbaumConjecture3_nonvacuous"
+      ],
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": [
+        "GrunbaumAffineDiametersConjecture.grunbaumConjecture4_nonvacuous"
+      ],
+      "GrunbaumAffineDiametersConjecture.theoremA": [
+        "GrunbaumAffineDiametersConjecture.theoremA_nonvacuous"
+      ],
+      "GrunbaumAffineDiametersConjecture.theoremB": [
+        "GrunbaumAffineDiametersConjecture.theoremB_nonvacuous"
+      ],
+      "GrunbaumAffineDiametersConjecture.theoremB_local": [
+        "GrunbaumAffineDiametersConjecture.theoremB_local_nonvacuous"
+      ]
+    },
+    "surface": [
+      "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter",
+      "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio",
+      "GrunbaumAffineDiametersConjecture.E",
+      "GrunbaumAffineDiametersConjecture.IsConvexBody",
+      "GrunbaumAffineDiametersConjecture.affineDiameters",
+      "GrunbaumAffineDiametersConjecture.IsAffineDiameter",
+      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3",
+      "GrunbaumAffineDiametersConjecture.Conjecture",
+      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4"
+    ],
+    "domain_model_surface": [
+      "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter",
+      "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio",
+      "GrunbaumAffineDiametersConjecture.E",
+      "GrunbaumAffineDiametersConjecture.IsConvexBody",
+      "GrunbaumAffineDiametersConjecture.affineDiameters",
+      "GrunbaumAffineDiametersConjecture.IsAffineDiameter",
+      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3",
+      "GrunbaumAffineDiametersConjecture.Conjecture",
+      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "GrunbaumAffineDiametersConjecture.Conjecture",
+        "details": [
+          "Set.encard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "GrunbaumAffineDiametersConjecture.theoremA",
+        "details": [
+          "Set.encard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "GrunbaumAffineDiametersConjecture.theoremB",
+        "details": [
+          "Set.encard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "GrunbaumAffineDiametersConjecture.theoremB_local",
+        "details": [
+          "Set.encard"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.IsConvexBody"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.theoremB_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio",
+          "GrunbaumAffineDiametersConjecture.E"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.isMinkowskiRatio_closedBall_zero",
+        "statement": "∀ {d : ℕ}, GrunbaumAffineDiametersConjecture.IsMinkowskiRatio (Metric.closedBall 0 1) 0 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter",
+          "GrunbaumAffineDiametersConjecture.E"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.isMinkowskiCenter_closedBall",
+        "statement": "∀ {d : ℕ}, GrunbaumAffineDiametersConjecture.IsMinkowskiCenter (Metric.closedBall 0 1) 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.affineDiameters"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.conjecture2_conclusion_closedBall",
+        "statement": "↑(2 + 1) ≤ {S : Set (GrunbaumAffineDiametersConjecture.E 2) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters (Metric.closedBall 0 1) ∧ 0 ∈ S}.encard"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsAffineDiameter"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.not_isAffineDiameter_self",
+        "statement": "∀ {d : ℕ} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a : GrunbaumAffineDiametersConjecture.E d}, ¬GrunbaumAffineDiametersConjecture.IsAffineDiameter K a a"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsConvexBody",
+          "GrunbaumAffineDiametersConjecture.E"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.not_isConvexBody_empty",
+        "statement": "∀ {d : ℕ}, ¬GrunbaumAffineDiametersConjecture.IsConvexBody ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.IsConvexBody",
+          "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.theoremA_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K) (p : GrunbaumAffineDiametersConjecture.E d) (_ : GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.affineDiameters"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.not_mem_affineDiameters_empty",
+        "statement": "∀ {d : ℕ} {S : Set (GrunbaumAffineDiametersConjecture.E d)}, S ∉ GrunbaumAffineDiametersConjecture.affineDiameters ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.affineDiameters"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.segment_mem_diametersThrough_zero",
+        "statement": "∀ {d : ℕ} {v : GrunbaumAffineDiametersConjecture.E d}, ‖v‖ = 1 → segment ℝ v (-v) ∈ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters (Metric.closedBall 0 1) ∧ 0 ∈ S}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsConvexBody",
+          "GrunbaumAffineDiametersConjecture.E"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.isConvexBody_closedBall",
+        "statement": "∀ {d : ℕ}, GrunbaumAffineDiametersConjecture.IsConvexBody (Metric.closedBall 0 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.IsConvexBody"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.grunbaumConjecture4_nonvacuous",
+        "statement": "∃ (K : Set (GrunbaumAffineDiametersConjecture.E 4)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.Conjecture"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.conjecture_three_holds",
+        "statement": "GrunbaumAffineDiametersConjecture.Conjecture 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsAffineDiameter"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.isAffineDiameter_comm",
+        "statement": "∀ {d : ℕ} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d}, GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b ↔ GrunbaumAffineDiametersConjecture.IsAffineDiameter K b a"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.IsConvexBody"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.grunbaumConjecture3_nonvacuous",
+        "statement": "∃ (K : Set (GrunbaumAffineDiametersConjecture.E 3)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.Conjecture"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.not_conjecture_zero",
+        "statement": "¬GrunbaumAffineDiametersConjecture.Conjecture 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsAffineDiameter",
+          "GrunbaumAffineDiametersConjecture.E"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.isAffineDiameter_closedBall",
+        "statement": "∀ {d : ℕ} {v : GrunbaumAffineDiametersConjecture.E d}, ‖v‖ = 1 → GrunbaumAffineDiametersConjecture.IsAffineDiameter (Metric.closedBall 0 1) v (-v)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.not_isMinkowskiRatio_lt_one",
+        "statement": "∀ {d : ℕ} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {p : GrunbaumAffineDiametersConjecture.E d} {r : ℝ}, r < 1 → ¬GrunbaumAffineDiametersConjecture.IsMinkowskiRatio K p r"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsAffineDiameter",
+          "GrunbaumAffineDiametersConjecture.E"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.isAffineDiameter_iff_unit_normal",
+        "statement": "∀ {d : ℕ} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d}, GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b ↔ a ∈ K ∧ b ∈ K ∧ ∃ (u : GrunbaumAffineDiametersConjecture.E d), ‖u‖ = 1 ∧ inner ℝ u b < inner ℝ u a ∧ ∀ x ∈ K, inner ℝ u b ≤ inner ℝ u x ∧ inner ℝ u x ≤ inner ℝ u a"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.IsAffineDiameter.ne",
+        "statement": "∀ {d : ℕ} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d}, GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b → a ≠ b"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter",
+          "GrunbaumAffineDiametersConjecture.E"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.not_isMinkowskiCenter_empty",
+        "statement": "∀ {d : ℕ}, ¬GrunbaumAffineDiametersConjecture.IsMinkowskiCenter ∅ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.IsConvexBody",
+          "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.theoremB_local_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K) (p : GrunbaumAffineDiametersConjecture.E d) (_ : GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p) (U : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : IsOpen U) (_ : p ∈ U), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.IsConvexBody"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter_nonvacuous",
+        "statement": "∃ (d : ℕ) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "GrunbaumAffineDiametersConjecture.conjecture2_conclusion_closedBall",
+        "GrunbaumAffineDiametersConjecture.conjecture_three_holds",
+        "GrunbaumAffineDiametersConjecture.isAffineDiameter_closedBall",
+        "GrunbaumAffineDiametersConjecture.isAffineDiameter_comm",
+        "GrunbaumAffineDiametersConjecture.isAffineDiameter_iff_unit_normal",
+        "GrunbaumAffineDiametersConjecture.isConvexBody_closedBall",
+        "GrunbaumAffineDiametersConjecture.isMinkowskiCenter_closedBall",
+        "GrunbaumAffineDiametersConjecture.isMinkowskiRatio_closedBall_zero",
+        "GrunbaumAffineDiametersConjecture.segment_mem_diametersThrough_zero"
+      ],
+      "negative": [
+        "GrunbaumAffineDiametersConjecture.not_conjecture_zero",
+        "GrunbaumAffineDiametersConjecture.not_isAffineDiameter_self",
+        "GrunbaumAffineDiametersConjecture.not_isConvexBody_empty",
+        "GrunbaumAffineDiametersConjecture.not_isMinkowskiCenter_empty",
+        "GrunbaumAffineDiametersConjecture.not_isMinkowskiRatio_lt_one",
+        "GrunbaumAffineDiametersConjecture.not_mem_affineDiameters_empty"
+      ]
+    }
+  },
+  "target": "GrunbaumAffineDiametersConjecture",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "GrunbaumAffineDiametersConjecture/Sanity.lean",
+  "source_files": 11,
+  "sources_sha256": "f301d7be1b199697ce0c1ac84eec51d48d1bd2a3dd5c2778be98c00b2c64fce8",
+  "per_file_sha256": {
+    "GrunbaumAffineDiametersConjecture.lean": "fd1a0debc599f87bdb37a6f80407757f290bcdb9a7a2cc39d9306d58b04685e2",
+    "GrunbaumAffineDiametersConjecture/Basic.lean": "eca3091f2414dfb1c21b4d5bdc76b9bad32ce693e7a05758b92063b966d4d541",
+    "GrunbaumAffineDiametersConjecture/BundleParity.lean": "0fcd2f5adae25fb6600f3c471060c5144044e1554f354c4ae43b5dd74c1d30ab",
+    "GrunbaumAffineDiametersConjecture/ConvexGeom.lean": "a548c95997e2c440b4f728dc38278f72ed3491cb640f7c12146239c7cefe80be",
+    "GrunbaumAffineDiametersConjecture/Mod2Chains.lean": "1cc1e512b1a0bdd2aca580700a64dca87267a4475d9f0981ceff85885b121e59",
+    "GrunbaumAffineDiametersConjecture/Mod2Excision.lean": "eb625d4e4a9842117c8640a56e45d474dc62115810dc8805ff9e743db6f37086",
+    "GrunbaumAffineDiametersConjecture/Persistence.lean": "00a6355a4ecc9016ef069420cdb7f65b7dc6e86a7b38126203e1d8cd99d62a01",
+    "GrunbaumAffineDiametersConjecture/Sanity.lean": "4b554fc9f0d5e9adcd007fd0b96979e843c3b49e522a44367fbd560dbd86ac95",
+    "GrunbaumAffineDiametersConjecture/Spec.lean": "ad6ce3dc6f1fd7ec697b2372f2a2a19008afe5590849551dbfc0962c05dc0d84",
+    "GrunbaumAffineDiametersConjecture/TheoremA.lean": "fd69c49b3f29ed5010512931eb764df3684fc4e52620865d01be11d42ac03476",
+    "GrunbaumAffineDiametersConjecture/Verify.lean": "49033ec3d3da581777e8fa9aa5792878af0712da47cc4ee50d3eac4621b2dc99"
+  },
+  "inputs_sha256": {
+    "GrunbaumAffineDiametersConjecture/Verify.lean": "49033ec3d3da581777e8fa9aa5792878af0712da47cc4ee50d3eac4621b2dc99",
+    "GrunbaumAffineDiametersConjecture.lean": "fd1a0debc599f87bdb37a6f80407757f290bcdb9a7a2cc39d9306d58b04685e2",
+    "GrunbaumAffineDiametersConjecture/Basic.lean": "eca3091f2414dfb1c21b4d5bdc76b9bad32ce693e7a05758b92063b966d4d541",
+    "GrunbaumAffineDiametersConjecture/BundleParity.lean": "0fcd2f5adae25fb6600f3c471060c5144044e1554f354c4ae43b5dd74c1d30ab",
+    "GrunbaumAffineDiametersConjecture/ConvexGeom.lean": "a548c95997e2c440b4f728dc38278f72ed3491cb640f7c12146239c7cefe80be",
+    "GrunbaumAffineDiametersConjecture/Mod2Chains.lean": "1cc1e512b1a0bdd2aca580700a64dca87267a4475d9f0981ceff85885b121e59",
+    "GrunbaumAffineDiametersConjecture/Mod2Excision.lean": "eb625d4e4a9842117c8640a56e45d474dc62115810dc8805ff9e743db6f37086",
+    "GrunbaumAffineDiametersConjecture/Persistence.lean": "00a6355a4ecc9016ef069420cdb7f65b7dc6e86a7b38126203e1d8cd99d62a01",
+    "GrunbaumAffineDiametersConjecture/Sanity.lean": "4b554fc9f0d5e9adcd007fd0b96979e843c3b49e522a44367fbd560dbd86ac95",
+    "GrunbaumAffineDiametersConjecture/Spec.lean": "ad6ce3dc6f1fd7ec697b2372f2a2a19008afe5590849551dbfc0962c05dc0d84",
+    "GrunbaumAffineDiametersConjecture/TheoremA.lean": "fd69c49b3f29ed5010512931eb764df3684fc4e52620865d01be11d42ac03476",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "26c94ca4b266130ad459b91481f39a9f45b62bcbb80f1edfc86408a7c6de5b50"
+  },
+  "per_file_code_signatures": {
+    "GrunbaumAffineDiametersConjecture.lean": {
+      "code_sha256": "c4d860d78512ca020ba3c1ff242341f985f65e9117c6e9b55b4f8f9783bf2d79",
+      "code_lines": 5,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GrunbaumAffineDiametersConjecture/Basic.lean": {
+      "code_sha256": "dcb9021796d7469f6a6be36e5325057b763e3fcc33df75ddfa295b972dd0636e",
+      "code_lines": 27,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GrunbaumAffineDiametersConjecture/BundleParity.lean": {
+      "code_sha256": "4bce3d5a24a8c320a2554390b730689c801bbf49158b7f49310cda2fcce04900",
+      "code_lines": 1447,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          31,
+          false,
+          "mod_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          165,
+          false,
+          "mod_doc"
+        ],
+        [
+          316,
+          false,
+          "mod_doc"
+        ],
+        [
+          316,
+          false,
+          "decl_doc"
+        ],
+        [
+          660,
+          false,
+          "mod_doc"
+        ],
+        [
+          660,
+          false,
+          "decl_doc"
+        ],
+        [
+          773,
+          false,
+          "decl_doc"
+        ],
+        [
+          880,
+          false,
+          "decl_doc"
+        ],
+        [
+          1241,
+          false,
+          "mod_doc"
+        ],
+        [
+          1241,
+          false,
+          "decl_doc"
+        ],
+        [
+          1388,
+          false,
+          "mod_doc"
+        ],
+        [
+          1388,
+          false,
+          "decl_doc"
+        ],
+        [
+          1438,
+          false,
+          "decl_doc"
+        ],
+        [
+          1444,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GrunbaumAffineDiametersConjecture/ConvexGeom.lean": {
+      "code_sha256": "f183b643b4fc2c03edb6cd327f5dcef0cb2bd51b116ce873fc96c359a1787e5d",
+      "code_lines": 1443,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          110,
+          false,
+          "mod_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          266,
+          false,
+          "decl_doc"
+        ],
+        [
+          304,
+          false,
+          "decl_doc"
+        ],
+        [
+          316,
+          false,
+          "mod_doc"
+        ],
+        [
+          316,
+          false,
+          "decl_doc"
+        ],
+        [
+          379,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          480,
+          false,
+          "mod_doc"
+        ],
+        [
+          480,
+          false,
+          "decl_doc"
+        ],
+        [
+          530,
+          false,
+          "decl_doc"
+        ],
+        [
+          580,
+          false,
+          "decl_doc"
+        ],
+        [
+          654,
+          false,
+          "decl_doc"
+        ],
+        [
+          656,
+          false,
+          "decl_doc"
+        ],
+        [
+          710,
+          false,
+          "decl_doc"
+        ],
+        [
+          746,
+          false,
+          "decl_doc"
+        ],
+        [
+          790,
+          false,
+          "decl_doc"
+        ],
+        [
+          808,
+          false,
+          "decl_doc"
+        ],
+        [
+          823,
+          false,
+          "mod_doc"
+        ],
+        [
+          823,
+          false,
+          "decl_doc"
+        ],
+        [
+          874,
+          false,
+          "decl_doc"
+        ],
+        [
+          933,
+          false,
+          "decl_doc"
+        ],
+        [
+          951,
+          false,
+          "decl_doc"
+        ],
+        [
+          953,
+          false,
+          "decl_doc"
+        ],
+        [
+          984,
+          false,
+          "decl_doc"
+        ],
+        [
+          1041,
+          false,
+          "decl_doc"
+        ],
+        [
+          1079,
+          false,
+          "decl_doc"
+        ],
+        [
+          1132,
+          false,
+          "decl_doc"
+        ],
+        [
+          1173,
+          false,
+          "decl_doc"
+        ],
+        [
+          1187,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GrunbaumAffineDiametersConjecture/Mod2Chains.lean": {
+      "code_sha256": "b699e6ceca78a22149749584d9180e5ae9830a3d6ef5da6871523c7394bd2435",
+      "code_lines": 2199,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "mod_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "decl_doc"
+        ],
+        [
+          223,
+          false,
+          "decl_doc"
+        ],
+        [
+          254,
+          false,
+          "decl_doc"
+        ],
+        [
+          274,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "mod_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          304,
+          false,
+          "decl_doc"
+        ],
+        [
+          306,
+          false,
+          "decl_doc"
+        ],
+        [
+          326,
+          false,
+          "decl_doc"
+        ],
+        [
+          344,
+          false,
+          "decl_doc"
+        ],
+        [
+          390,
+          false,
+          "decl_doc"
+        ],
+        [
+          407,
+          false,
+          "mod_doc"
+        ],
+        [
+          407,
+          false,
+          "decl_doc"
+        ],
+        [
+          448,
+          false,
+          "decl_doc"
+        ],
+        [
+          454,
+          false,
+          "decl_doc"
+        ],
+        [
+          464,
+          false,
+          "decl_doc"
+        ],
+        [
+          466,
+          false,
+          "decl_doc"
+        ],
+        [
+          500,
+          false,
+          "decl_doc"
+        ],
+        [
+          503,
+          false,
+          "decl_doc"
+        ],
+        [
+          511,
+          false,
+          "decl_doc"
+        ],
+        [
+          513,
+          false,
+          "decl_doc"
+        ],
+        [
+          539,
+          false,
+          "decl_doc"
+        ],
+        [
+          541,
+          false,
+          "decl_doc"
+        ],
+        [
+          603,
+          false,
+          "decl_doc"
+        ],
+        [
+          632,
+          false,
+          "decl_doc"
+        ],
+        [
+          651,
+          false,
+          "mod_doc"
+        ],
+        [
+          651,
+          false,
+          "decl_doc"
+        ],
+        [
+          705,
+          false,
+          "decl_doc"
+        ],
+        [
+          713,
+          false,
+          "decl_doc"
+        ],
+        [
+          715,
+          false,
+          "decl_doc"
+        ],
+        [
+          983,
+          false,
+          "decl_doc"
+        ],
+        [
+          1005,
+          false,
+          "decl_doc"
+        ],
+        [
+          1226,
+          false,
+          "decl_doc"
+        ],
+        [
+          1246,
+          false,
+          "decl_doc"
+        ],
+        [
+          1268,
+          false,
+          "decl_doc"
+        ],
+        [
+          1340,
+          false,
+          "mod_doc"
+        ],
+        [
+          1340,
+          false,
+          "decl_doc"
+        ],
+        [
+          1341,
+          false,
+          "decl_doc"
+        ],
+        [
+          1385,
+          false,
+          "decl_doc"
+        ],
+        [
+          1423,
+          false,
+          "decl_doc"
+        ],
+        [
+          1459,
+          false,
+          "decl_doc"
+        ],
+        [
+          1517,
+          false,
+          "decl_doc"
+        ],
+        [
+          1571,
+          false,
+          "decl_doc"
+        ],
+        [
+          1606,
+          false,
+          "decl_doc"
+        ],
+        [
+          1675,
+          false,
+          "decl_doc"
+        ],
+        [
+          1682,
+          false,
+          "decl_doc"
+        ],
+        [
+          1741,
+          false,
+          "decl_doc"
+        ],
+        [
+          1767,
+          false,
+          "decl_doc"
+        ],
+        [
+          1808,
+          false,
+          "decl_doc"
+        ],
+        [
+          1812,
+          false,
+          "decl_doc"
+        ],
+        [
+          1867,
+          false,
+          "decl_doc"
+        ],
+        [
+          2008,
+          false,
+          "decl_doc"
+        ],
+        [
+          2011,
+          false,
+          "decl_doc"
+        ],
+        [
+          2022,
+          false,
+          "decl_doc"
+        ],
+        [
+          2025,
+          false,
+          "decl_doc"
+        ],
+        [
+          2032,
+          false,
+          "decl_doc"
+        ],
+        [
+          2115,
+          false,
+          "decl_doc"
+        ],
+        [
+          2119,
+          false,
+          "decl_doc"
+        ],
+        [
+          2139,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GrunbaumAffineDiametersConjecture/Mod2Excision.lean": {
+      "code_sha256": "45698caad19410eb0a946dad5f463608d3c7c8ee45cc9bc4a15f8a4b12530a6c",
+      "code_lines": 2179,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          361,
+          false,
+          "decl_doc"
+        ],
+        [
+          368,
+          false,
+          "decl_doc"
+        ],
+        [
+          404,
+          false,
+          "decl_doc"
+        ],
+        [
+          430,
+          false,
+          "mod_doc"
+        ],
+        [
+          443,
+          false,
+          "decl_doc"
+        ],
+        [
+          501,
+          false,
+          "decl_doc"
+        ],
+        [
+          754,
+          false,
+          "decl_doc"
+        ],
+        [
+          804,
+          false,
+          "mod_doc"
+        ],
+        [
+          804,
+          false,
+          "decl_doc"
+        ],
+        [
+          806,
+          false,
+          "decl_doc"
+        ],
+        [
+          818,
+          false,
+          "decl_doc"
+        ],
+        [
+          911,
+          false,
+          "decl_doc"
+        ],
+        [
+          974,
+          false,
+          "decl_doc"
+        ],
+        [
+          1717,
+          false,
+          "decl_doc"
+        ],
+        [
+          1815,
+          false,
+          "mod_doc"
+        ],
+        [
+          1815,
+          false,
+          "decl_doc"
+        ],
+        [
+          1831,
+          false,
+          "decl_doc"
+        ],
+        [
+          1903,
+          false,
+          "decl_doc"
+        ],
+        [
+          2043,
+          false,
+          "decl_doc"
+        ],
+        [
+          2115,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GrunbaumAffineDiametersConjecture/Persistence.lean": {
+      "code_sha256": "800f8620d1716b2c144c52c0a84e35efcf4cf5694b949f4f3cf4219dcea2ae4a",
+      "code_lines": 2444,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ],
+        [
+          163,
+          false,
+          "mod_doc"
+        ],
+        [
+          163,
+          false,
+          "decl_doc"
+        ],
+        [
+          225,
+          false,
+          "decl_doc"
+        ],
+        [
+          248,
+          false,
+          "mod_doc"
+        ],
+        [
+          293,
+          false,
+          "decl_doc"
+        ],
+        [
+          888,
+          false,
+          "mod_doc"
+        ],
+        [
+          888,
+          false,
+          "decl_doc"
+        ],
+        [
+          1002,
+          false,
+          "decl_doc"
+        ],
+        [
+          1083,
+          false,
+          "decl_doc"
+        ],
+        [
+          1171,
+          false,
+          "decl_doc"
+        ],
+        [
+          1382,
+          false,
+          "mod_doc"
+        ],
+        [
+          1382,
+          false,
+          "decl_doc"
+        ],
+        [
+          1414,
+          false,
+          "decl_doc"
+        ],
+        [
+          1555,
+          false,
+          "mod_doc"
+        ],
+        [
+          1555,
+          false,
+          "decl_doc"
+        ],
+        [
+          1868,
+          false,
+          "mod_doc"
+        ],
+        [
+          1868,
+          false,
+          "decl_doc"
+        ],
+        [
+          1883,
+          false,
+          "decl_doc"
+        ],
+        [
+          1885,
+          false,
+          "decl_doc"
+        ],
+        [
+          1897,
+          false,
+          "decl_doc"
+        ],
+        [
+          2158,
+          false,
+          "decl_doc"
+        ],
+        [
+          2166,
+          false,
+          "decl_doc"
+        ],
+        [
+          2173,
+          false,
+          "decl_doc"
+        ],
+        [
+          2221,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GrunbaumAffineDiametersConjecture/Sanity.lean": {
+      "code_sha256": "636e5fcbafdc85ccc6b951eb87afa4ced601037b4e7f836d3d9a08cf54f6bf84",
+      "code_lines": 179,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          130,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GrunbaumAffineDiametersConjecture/Spec.lean": {
+      "code_sha256": "497b0274312eee6784074a2ac825d8ba74134b8fa96ad812f08c3b37988edb19",
+      "code_lines": 30,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GrunbaumAffineDiametersConjecture/TheoremA.lean": {
+      "code_sha256": "2e4b92f099d9b33fd168941f371190fa852057c68ed8e4982f2564993a55b400",
+      "code_lines": 1035,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          269,
+          false,
+          "decl_doc"
+        ],
+        [
+          329,
+          false,
+          "mod_doc"
+        ],
+        [
+          329,
+          false,
+          "decl_doc"
+        ],
+        [
+          331,
+          false,
+          "decl_doc"
+        ],
+        [
+          386,
+          false,
+          "decl_doc"
+        ],
+        [
+          389,
+          false,
+          "decl_doc"
+        ],
+        [
+          609,
+          false,
+          "mod_doc"
+        ],
+        [
+          609,
+          false,
+          "decl_doc"
+        ],
+        [
+          621,
+          false,
+          "decl_doc"
+        ],
+        [
+          702,
+          false,
+          "decl_doc"
+        ],
+        [
+          851,
+          false,
+          "decl_doc"
+        ],
+        [
+          855,
+          false,
+          "mod_doc"
+        ],
+        [
+          855,
+          false,
+          "decl_doc"
+        ],
+        [
+          1030,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GrunbaumAffineDiametersConjecture/Verify.lean": {
+      "code_sha256": "afe19a3b07dedaa575c16af05ff68a5a7e66c3fa9aab42f6bd76ba1e9c75ef1a",
+      "code_lines": 31,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "26c94ca4b266130ad459b91481f39a9f45b62bcbb80f1edfc86408a7c6de5b50",
+    "lakefile.toml": "eae098aa17e8b233793b1113ff10767c9aff968b6f9933f711f5a2f38e722e76"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "GrunbaumAffineDiametersConjecture.theoremB_nonvacuous",
+      "GrunbaumAffineDiametersConjecture.isMinkowskiRatio_closedBall_zero",
+      "GrunbaumAffineDiametersConjecture.isMinkowskiCenter_closedBall",
+      "GrunbaumAffineDiametersConjecture.conjecture2_conclusion_closedBall",
+      "GrunbaumAffineDiametersConjecture.not_isAffineDiameter_self",
+      "GrunbaumAffineDiametersConjecture.not_isConvexBody_empty",
+      "GrunbaumAffineDiametersConjecture.theoremA_nonvacuous",
+      "GrunbaumAffineDiametersConjecture.not_mem_affineDiameters_empty",
+      "GrunbaumAffineDiametersConjecture.segment_mem_diametersThrough_zero",
+      "GrunbaumAffineDiametersConjecture.isConvexBody_closedBall",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4_nonvacuous",
+      "GrunbaumAffineDiametersConjecture.conjecture_three_holds",
+      "GrunbaumAffineDiametersConjecture.isAffineDiameter_comm",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3_nonvacuous",
+      "GrunbaumAffineDiametersConjecture.not_conjecture_zero",
+      "GrunbaumAffineDiametersConjecture.isAffineDiameter_closedBall",
+      "GrunbaumAffineDiametersConjecture.not_isMinkowskiRatio_lt_one",
+      "GrunbaumAffineDiametersConjecture.isAffineDiameter_iff_unit_normal",
+      "GrunbaumAffineDiametersConjecture.IsAffineDiameter.ne",
+      "GrunbaumAffineDiametersConjecture.not_isMinkowskiCenter_empty",
+      "GrunbaumAffineDiametersConjecture.theoremB_local_nonvacuous",
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 6,
+    "positive_tests": 9,
+    "negative_tests": 6,
+    "errors": []
+  }
+}

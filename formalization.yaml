@@ -1,0 +1,175 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Four Affine Diameters at a Minkowski Center and Five Near It"
+  description: "Pure-kernel Lean 4.35 + Mathlib formalization proving 2 core theorems (theoremA, theoremB_local) and 4 supporting results (exists_minkowskiCenter, grunbaumConjecture3, theoremB, grunbaumConjecture4) — all 6 of 6 tracked interfaces unconditional (zero sorry in the proof library, zero native_decide, standard axioms only): every compact convex body K in R^d with nonempty interior has a Minkowski center; for every d >= 3, every Minkowski center lies in int K and on at least 4 distinct affine diameters (Theorem A, settling Grunbaum's interior-point conjecture for d = 3); and every open neighborhood of any Minkowski center contains an interior point on at least 5 distinct affine diameters (Theorem B, settling d = 4; d >= 5 remains open). No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/grunbaum-affine-diameters-conjecture"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.MG"]
+  msc2020: ["52A20", "52A35"]
+
+sources:
+  - title: "Four Affine Diameters at a Minkowski Center and Five Near It"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/grunbaum-affine-diameters-conjecture"
+    type: paper
+    location: "https://mathdiscoveries.org/results/grunbaum-affine-diameters-conjecture"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion research finding. All 6 compared theorems (6 of 6 claims, zero external barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Geometric coincidence results from multiplicity of continuous maps"
+    authors:
+      - "Roman N. Karasev"
+    id: "arxiv:1106.6176"
+    type: paper
+    location: "https://arxiv.org/abs/1106.6176"
+    relationship: background
+    note: "Remark 2.5 states Grunbaum's affine diameters conjecture and Theorem 2.4 gives lower bounds for strictly convex bodies."
+  - title: "Affine diameters of convex bodies"
+    authors:
+      - "Imre Barany"
+      - "Daniel Hug"
+      - "Rolf Schneider"
+    id: "arxiv:1403.7158"
+    type: paper
+    location: "https://arxiv.org/abs/1403.7158"
+    relationship: background
+    note: "Introduction gives the affine diameter definition; studies average affine diameter counts for convex polytopes."
+  - title: "Dual mean Minkowski measures and the Grunbaum conjecture for affine diameters"
+    authors:
+      - "Qi Guo"
+      - "Gabor Toth"
+    id: "doi:10.2140/pjm.2018.292.117"
+    type: paper
+    location: "https://doi.org/10.2140/pjm.2018.292.117"
+    relationship: background
+    note: "Pacific J. Math. 292 (2018); relates dual mean Minkowski measures to Grunbaum's conjecture (abstract reviewed in prior-work log; full journal text not consulted)."
+  - title: "A kinematic formula for affine diameters and affine medians of a convex set"
+    authors:
+      - "V. V. Makeev"
+    id: "doi:10.1023/B:JOTH.0000008767.34024.40"
+    type: paper
+    location: "https://doi.org/10.1023/B:JOTH.0000008767.34024.40"
+    relationship: background
+    note: "Journal of Mathematical Sciences 119 (2004), 257-259 (transl. from Zap. Nauchn. Sem. POMI 280 (2001), 234-238, https://www.mathnet.ru/eng/znsl1482), Theorem 1.1(1); C^2 positively curved parity variant."
+  - title: "On affine diameters and chords of convex compacta"
+    authors:
+      - "V. V. Makeev"
+    id: "doi:10.1007/s10958-005-0413-7"
+    type: paper
+    location: "https://doi.org/10.1007/s10958-005-0413-7"
+    relationship: background
+    note: "Journal of Mathematical Sciences 131 (2005), no. 1, 5401-5405 (transl. from Zap. Nauchn. Sem. POMI 299 (2003), https://www.mathnet.ru/eng/znsl1127), Theorem 3; chords of a fixed-point-free boundary involution cover the interior, giving no more than three affine diameters through one point of a general body in R^3."
+  - title: "Measures of symmetry for convex sets"
+    authors:
+      - "Branko Grunbaum"
+    id: "grunbaum-1963-measures-of-symmetry"
+    type: paper
+    location: "Proc. Sympos. Pure Math. 7 (1963), Section 6.5"
+    relationship: background
+    note: "Original formulation of the affine diameters conjecture (cited via Karasev arXiv:1106.6176 Remark 2.5; original 1963 volume not consulted directly)."
+  - title: "The Critical Set of a Convex Body"
+    authors:
+      - "V. L. Klee"
+    id: "doi:10.2307/2372627"
+    type: paper
+    location: "https://doi.org/10.2307/2372627"
+    relationship: background
+    note: "American Journal of Mathematics 75 (1953), 178. Introduces the critical set of a convex body; implication r > d - 1 => >= d + 1 affine diameters cited via Guo-Toth (2018) abstract (Crossref metadata verified, original 1953 journal text unread)."
+  - title: "On Grunbaum's problem on affine diameters"
+    authors:
+      - "V. P. Soltan"
+      - "Manh Chung Nguyen"
+    id: "Zbl:0674.52002"
+    type: paper
+    location: "https://zbmath.org/4103862"
+    relationship: background
+    note: "Soobshch. Akad. Nauk Gruz. SSR 132 (1988), no. 1, 33-35 (Zbl 0674.52002). Unrestricted general-body alternative: continuum of points on >= 3 affine diameters or a point on a continuum of affine diameters (zbMATH Open record and review verified; original article unread). Its proof, read as reproduced in Soltan 2005 (Result 6.3, p. 55), is the source of the persistence of the maximizing diameters used in Step 5."
+  - title: "A theorem on affine diameters of convex polytopes"
+    authors:
+      - "H. Martini"
+      - "V. Soltan"
+    id: "Zbl:1049.52003"
+    type: paper
+    location: "https://zbmath.org/2099000"
+    relationship: background
+    note: "Acta Scientiarum Mathematicarum (Szeged) 69 (2003), nos. 1-2, 431-440. Read pp. 431-432 in the journal PDF at https://www.acta.hu/download.phtml?id=2728. Theorem 1 assumes finitely many affine diameters through every point of a polytope and gives measure zero for the set of points on an even number. This comparison is independent of the proof."
+  - title: "Affine diameters of convex bodies - a survey"
+    authors:
+      - "Valeriu Soltan"
+    id: "doi:10.1016/j.exmath.2005.01.019"
+    type: paper
+    location: "https://doi.org/10.1016/j.exmath.2005.01.019"
+    relationship: background
+    note: "Expositiones Mathematicae 23 (2005), 47-63; Sections 1 and 5-6 and the reference list read in full text. Problem 6.2 (Grunbaum's question listed as open); Section 5 and Result 5.3 (Klee's bound m >= r + 1 and three affine diameters at a critical point, pp. 53-54); the p. 54 example of a critical point dividing exactly three chords in the critical ratio (the paper's bipyramid is its d = 3 case); Result 6.3 with proof (Soltan-Nguyen alternative and the persistence argument used in Step 5, p. 55); Problem 6.4 (p. 56)."
+  - title: "Ph.D. thesis (State University of Moldova, 1990, in Russian)"
+    authors:
+      - "M. H. Nguyen"
+    id: "nguyen-1990-thesis-via-soltan-2005"
+    type: other
+    location: "Reported in Soltan, Expo. Math. 23 (2005), p. 56, reference [60]"
+    relationship: background
+    note: "As reported in Soltan's 2005 survey (p. 56): every convex d-polytope has a continuum of points each on at least five affine diameters. The thesis itself was not read; the paper uses the report only for d >= 3, as a comparison for polytopes."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4.35 + Mathlib formalization proving 2 core theorems (theoremA, theoremB_local) and 4 supporting statements (exists_minkowskiCenter, grunbaumConjecture3, theoremB, grunbaumConjecture4) — all 6 of 6 tracked interfaces in comparator.json unconditional (0 external barriers; 22 Sanity.lean declarations: 6 hypothesis-satisfiability witnesses, 10 affirmative definition/result tests, and 6 negative definition tests; GrunbaumAffineDiametersConjecture/Verify.lean checks axioms on those 28 explicitly listed declarations; Solution.lean and the audited proof library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 6 intentional Palomar Comparator sorry placeholders). The general conjecture for d >= 5 remains open."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4.35.0 kernel checking (lake build and GrunbaumAffineDiametersConjecture/Verify.lean axiom checks on Solution.lean and the proved library, while Challenge.lean holds Palomar Comparator sorry placeholders; mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission); raw prompt and session transcripts are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build VM and local workstation"
+      prompting_notes: "Statement-first pure-kernel Lean 4.35 + Mathlib formalization; raw prompt transcripts and session logs are not archived in this repository."
+    - method: agent
+      models: []
+      framework: "AI systems (statement-fidelity audit)"
+      tool_setup: "Statement-fidelity back-translation and claim-alignment checks recorded in GrunbaumAffineDiametersConjecture/fidelity.json; raw prompt and session transcripts are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local workstation"
+      prompting_notes: "Statement-fidelity back-translation and claim-alignment review recorded in the companion archive. No human mathematician has yet refereed the proof."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author handled problem selection, workflow operation, and release curation without manually authoring or refereeing the proofs; AI systems handled Lean 4 formalization and statement-fidelity checking, while the Lean 4.35.0 kernel (via lake build and GrunbaumAffineDiametersConjecture/Verify.lean) performed mechanical proof checking (with Palomar Comparator verification running after submission). Raw prompt and session transcripts are unrecorded in this archive. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None. All 6 of 6 compared theorems are proved unconditionally in pure-kernel Lean 4.35 with zero external barriers."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "An automated statement-fidelity assessment examined all 6 compared formal theorem statements (2 core theorems and 4 supporting corollaries/existence), all 9 core definitions in Spec.lean and Challenge.lean, and all 22 Sanity.lean declarations (6 hypothesis-satisfiability witnesses, 10 affirmative tests, and 6 negative tests), mapping and comparing the formal statements against the companion informal mathematical statements as documented in the pinned records (GrunbaumAffineDiametersConjecture/fidelity.json). Mechanically, the Lean 4.35.0 kernel (lake build and GrunbaumAffineDiametersConjecture/Verify.lean covering the 28 explicitly listed declarations: the 6 compared interfaces and 22 Sanity.lean declarations) verifies zero sorry in Solution.lean and the proof library, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "GrunbaumAffineDiametersConjecture"
+  theorems:
+    - name: "exists_minkowskiCenter"
+      informal: "C1: Every compact convex body K in R^d with nonempty interior has a Minkowski center p in K."
+    - name: "theoremA"
+      informal: "C2 (Theorem A): For every integer d >= 3, every compact convex body K in R^d with nonempty interior, and every Minkowski center p of K, p lies in int K and on at least 4 distinct affine diameters."
+    - name: "grunbaumConjecture3"
+      informal: "C3: Grunbaum's interior-point affine diameters conjecture holds for d = 3 (every compact convex body K in R^3 has an interior point on at least 4 distinct affine diameters)."
+    - name: "theoremB_local"
+      informal: "C4 (Theorem B, local): For every integer d >= 3, every compact convex body K in R^d with nonempty interior, every Minkowski center p of K, and every open neighborhood U of p, there exists q in U intersect int K on at least 5 distinct affine diameters."
+    - name: "theoremB"
+      informal: "C5 (Theorem B): For every integer d >= 3 and every compact convex body K in R^d with nonempty interior, there exists q in int K on at least 5 distinct affine diameters."
+    - name: "grunbaumConjecture4"
+      informal: "C6: Grunbaum's interior-point affine diameters conjecture holds for d = 4 (every compact convex body K in R^4 has an interior point on at least 5 distinct affine diameters)."

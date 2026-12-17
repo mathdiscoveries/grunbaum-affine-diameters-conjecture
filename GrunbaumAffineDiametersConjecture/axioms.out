@@ -1,0 +1,52 @@
+'GrunbaumAffineDiametersConjecture.exists_minkowskiCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumAffineDiametersConjecture.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumAffineDiametersConjecture.grunbaumConjecture3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumAffineDiametersConjecture.theoremB_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumAffineDiametersConjecture.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumAffineDiametersConjecture.grunbaumConjecture4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumAffineDiametersConjecture.isAffineDiameter_iff_unit_normal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumAffineDiametersConjecture.isAffineDiameter_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumAffineDiametersConjecture.IsAffineDiameter.ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumAffineDiametersConjecture.isConvexBody_closedBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumAffineDiametersConjecture.isMinkowskiRatio_closedBall_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumAffineDiametersConjecture.isMinkowskiCenter_closedBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumAffineDiametersConjecture.isAffineDiameter_closedBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumAffineDiametersConjecture.segment_mem_diametersThrough_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumAffineDiametersConjecture.conjecture2_conclusion_closedBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumAffineDiametersConjecture.exists_minkowskiCenter_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumAffineDiametersConjecture.theoremA_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumAffineDiametersConjecture.grunbaumConjecture3_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumAffineDiametersConjecture.theoremB_local_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumAffineDiametersConjecture.theoremB_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumAffineDiametersConjecture.grunbaumConjecture4_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumAffineDiametersConjecture.not_isConvexBody_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumAffineDiametersConjecture.not_isAffineDiameter_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumAffineDiametersConjecture.not_isMinkowskiRatio_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumAffineDiametersConjecture.not_isMinkowskiCenter_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumAffineDiametersConjecture.not_mem_affineDiameters_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GrunbaumAffineDiametersConjecture.conjecture_three_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrunbaumAffineDiametersConjecture.not_conjecture_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

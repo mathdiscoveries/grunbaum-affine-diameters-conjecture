@@ -1,0 +1,140 @@
+{
+  "definitions": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℕ∞"
+      ],
+      "kind": "def",
+      "name": "GrunbaumAffineDiametersConjecture.Conjecture",
+      "type": "ℕ → Prop",
+      "value": "fun (d : ℕ) =>\n  ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)),\n    GrunbaumAffineDiametersConjecture.IsConvexBody K →\n      ∃ p ∈ interior K,\n        ↑(d + 1) ≤\n          {S : Set (GrunbaumAffineDiametersConjecture.E d) |\n              S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ p ∈ S}.encard",
+      "value_typed": "fun (d : ℕ) =>\n  ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)),\n    GrunbaumAffineDiametersConjecture.IsConvexBody K →\n      ∃ p ∈ interior K,\n        (↑(d + 1) : ℕ∞) ≤\n          {S : Set (GrunbaumAffineDiametersConjecture.E d) |\n              S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ p ∈ S}.encard"
+    },
+    {
+      "kind": "def",
+      "name": "GrunbaumAffineDiametersConjecture.E",
+      "type": "ℕ → Type",
+      "value": "fun (d : ℕ) => EuclideanSpace ℝ (Fin d)"
+    },
+    {
+      "kind": "def",
+      "name": "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3",
+      "type": "Prop",
+      "value": "GrunbaumAffineDiametersConjecture.Conjecture 3"
+    },
+    {
+      "kind": "def",
+      "name": "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4",
+      "type": "Prop",
+      "value": "GrunbaumAffineDiametersConjecture.Conjecture 4"
+    },
+    {
+      "kind": "def",
+      "name": "GrunbaumAffineDiametersConjecture.IsAffineDiameter",
+      "type": "{d : ℕ} →\n  Set (GrunbaumAffineDiametersConjecture.E d) →\n    GrunbaumAffineDiametersConjecture.E d → GrunbaumAffineDiametersConjecture.E d → Prop",
+      "value": "fun {d : ℕ} (K : Set (GrunbaumAffineDiametersConjecture.E d)) (a b : GrunbaumAffineDiametersConjecture.E d) =>\n  a ∈ K ∧ b ∈ K ∧ ∃ (f : GrunbaumAffineDiametersConjecture.E d →L[ℝ] ℝ), f b < f a ∧ ∀ x ∈ K, f b ≤ f x ∧ f x ≤ f a",
+      "value_typed": "fun {d : ℕ} (K : Set (GrunbaumAffineDiametersConjecture.E d)) (a b : GrunbaumAffineDiametersConjecture.E d) =>\n  a ∈ K ∧\n    b ∈ K ∧\n      ∃ (f : GrunbaumAffineDiametersConjecture.E d →L[ℝ] ℝ),\n        (f : GrunbaumAffineDiametersConjecture.E d → ℝ) b < (f : GrunbaumAffineDiametersConjecture.E d → ℝ) a ∧\n          ∀ x ∈ K,\n            (f : GrunbaumAffineDiametersConjecture.E d → ℝ) b ≤ (f : GrunbaumAffineDiametersConjecture.E d → ℝ) x ∧\n              (f : GrunbaumAffineDiametersConjecture.E d → ℝ) x ≤ (f : GrunbaumAffineDiametersConjecture.E d → ℝ) a"
+    },
+    {
+      "kind": "def",
+      "name": "GrunbaumAffineDiametersConjecture.IsConvexBody",
+      "type": "{d : ℕ} → Set (GrunbaumAffineDiametersConjecture.E d) → Prop",
+      "value": "fun {d : ℕ} (K : Set (GrunbaumAffineDiametersConjecture.E d)) => IsCompact K ∧ Convex ℝ K ∧ (interior K).Nonempty"
+    },
+    {
+      "kind": "def",
+      "name": "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter",
+      "type": "{d : ℕ} → Set (GrunbaumAffineDiametersConjecture.E d) → GrunbaumAffineDiametersConjecture.E d → Prop",
+      "value": "fun {d : ℕ} (K : Set (GrunbaumAffineDiametersConjecture.E d)) (p : GrunbaumAffineDiametersConjecture.E d) =>\n  ∃ (r : ℝ),\n    GrunbaumAffineDiametersConjecture.IsMinkowskiRatio K p r ∧\n      ∀ (q : GrunbaumAffineDiametersConjecture.E d) (s : ℝ),\n        GrunbaumAffineDiametersConjecture.IsMinkowskiRatio K q s → r ≤ s"
+    },
+    {
+      "kind": "def",
+      "name": "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio",
+      "type": "{d : ℕ} → Set (GrunbaumAffineDiametersConjecture.E d) → GrunbaumAffineDiametersConjecture.E d → ℝ → Prop",
+      "value": "fun {d : ℕ} (K : Set (GrunbaumAffineDiametersConjecture.E d)) (p : GrunbaumAffineDiametersConjecture.E d) (r : ℝ) =>\n  p ∈ K ∧ 1 ≤ r ∧ ∀ x ∈ K, ∃ y ∈ K, x - p = -r • (y - p)"
+    },
+    {
+      "kind": "def",
+      "name": "GrunbaumAffineDiametersConjecture.affineDiameters",
+      "type": "{d : ℕ} → Set (GrunbaumAffineDiametersConjecture.E d) → Set (Set (GrunbaumAffineDiametersConjecture.E d))",
+      "value": "fun {d : ℕ} (K : Set (GrunbaumAffineDiametersConjecture.E d)) =>\n  {S : Set (GrunbaumAffineDiametersConjecture.E d) |\n    ∃ (a : GrunbaumAffineDiametersConjecture.E d) (b : GrunbaumAffineDiametersConjecture.E d),\n      GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b ∧ S = segment ℝ a b}"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "GrunbaumAffineDiametersConjecture.Conjecture",
+      "details": [
+        "Set.encard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "GrunbaumAffineDiametersConjecture.theoremA",
+      "details": [
+        "Set.encard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "GrunbaumAffineDiametersConjecture.theoremB",
+      "details": [
+        "Set.encard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "GrunbaumAffineDiametersConjecture.theoremB_local",
+      "details": [
+        "Set.encard"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter",
+      "statement": "∀ {d : ℕ} (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∃ (p : GrunbaumAffineDiametersConjecture.E d), GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p",
+      "statement_sha256": "bb2c648d90f74b8695a2c6c29a6af3ad6696c8ec3fc64405920a242ad213d909"
+    },
+    {
+      "name": "GrunbaumAffineDiametersConjecture.grunbaumConjecture3",
+      "statement": "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3",
+      "statement_sha256": "ae8582f5ccb811b2f044761fdb40754e65210f80b0de8b61fdb507b2f480cdcc"
+    },
+    {
+      "name": "GrunbaumAffineDiametersConjecture.grunbaumConjecture4",
+      "statement": "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4",
+      "statement_sha256": "a7bcdaa8cf7250e574b6bc9eeb07ca0425e10a106d7b4163928829ff043d3915"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℕ∞"
+      ],
+      "name": "GrunbaumAffineDiametersConjecture.theoremA",
+      "statement": "∀ (d : ℕ), 3 ≤ d → ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∀ (p : GrunbaumAffineDiametersConjecture.E d), GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p → p ∈ interior K ∧ ↑4 ≤ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ p ∈ S}.encard",
+      "statement_sha256": "cc972b693ff121c42527faa81e2013fbc0413b9514cda9d58a64c3042d901a4b",
+      "statement_typed": "∀ (d : ℕ), 3 ≤ d → ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∀ (p : GrunbaumAffineDiametersConjecture.E d), GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p → p ∈ interior K ∧ (↑4 : ℕ∞) ≤ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ p ∈ S}.encard"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℕ∞"
+      ],
+      "name": "GrunbaumAffineDiametersConjecture.theoremB",
+      "statement": "∀ (d : ℕ), 3 ≤ d → ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∃ q ∈ interior K, ↑5 ≤ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ q ∈ S}.encard",
+      "statement_sha256": "1823bba4250cbdf99c6661aea650652c717e55f5c599d4e4130994a6082a0aa6",
+      "statement_typed": "∀ (d : ℕ), 3 ≤ d → ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∃ q ∈ interior K, (↑5 : ℕ∞) ≤ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ q ∈ S}.encard"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℕ∞"
+      ],
+      "name": "GrunbaumAffineDiametersConjecture.theoremB_local",
+      "statement": "∀ (d : ℕ), 3 ≤ d → ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∀ (p : GrunbaumAffineDiametersConjecture.E d), GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p → ∀ (U : Set (GrunbaumAffineDiametersConjecture.E d)), IsOpen U → p ∈ U → ∃ q ∈ U ∩ interior K, ↑5 ≤ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ q ∈ S}.encard",
+      "statement_sha256": "2a3e97baa73d691a91b045af73125afd49199054420b77781086c72adae4180f",
+      "statement_typed": "∀ (d : ℕ), 3 ≤ d → ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∀ (p : GrunbaumAffineDiametersConjecture.E d), GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p → ∀ (U : Set (GrunbaumAffineDiametersConjecture.E d)), IsOpen U → p ∈ U → ∃ q ∈ U ∩ interior K, (↑5 : ℕ∞) ≤ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ q ∈ S}.encard"
+    }
+  ]
+}

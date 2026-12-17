@@ -1,0 +1,55 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "title": "Four Affine Diameters at a Minkowski Center and Five Near It",
+  "description": "Standalone Lean 4.35 + Mathlib formalization proving 2 core theorems (theoremA, theoremB_local) and 4 supporting statements (exists_minkowskiCenter, grunbaumConjecture3, theoremB, grunbaumConjecture4) — all 6 of 6 tracked interfaces unconditional (zero sorry in Solution.lean and the proof library while Challenge.lean intentionally holds 6 Palomar Comparator sorry placeholders, zero native_decide, zero external barriers, standard axioms only): every compact convex body K in R^d with nonempty interior has a Minkowski center; for d >= 3 every Minkowski center lies in int K and on at least 4 distinct affine diameters (settling Grunbaum's interior-point conjecture for d = 3); and every open neighborhood of any Minkowski center contains an interior point on at least 5 distinct affine diameters (settling d = 4; d >= 5 remains open). Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/grunbaum-affine-diameters-conjecture",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "convex geometry",
+    "affine diameters",
+    "Minkowski center",
+    "Grunbaum conjecture"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/grunbaum-affine-diameters-conjecture",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.2140/pjm.2018.292.117",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1023/B:JOTH.0000008767.34024.40",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/2372627",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s10958-005-0413-7",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.exmath.2005.01.019",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+}

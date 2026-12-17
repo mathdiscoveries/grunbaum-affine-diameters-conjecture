@@ -1,0 +1,46 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "8a311aa84bb8771359d25334bac3401c70acf9f9b6e1822de22382c40126cb97",
+      "source_lines": 10,
+      "reader_sha256": "9e8de759e1e01064cc25e3fe7c8be19f03413ec7d43121a867f8ba1e79b1d23a",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "GrunbaumAffineDiametersConjecture/fidelity.json",
+      "source_sha256": "809943c47956bb73ac7a4e81f8a6ed0e55d08b95ebb7a89ec3ee531bfe6e0b0a",
+      "source_lines": 114,
+      "reader_sha256": "fd8fdf116c7c756be7d38b1156a029c9017ad167930410258a4053a304749bb2",
+      "reader_lines": 93,
+      "summary": "standalone reader metadata export; reader prose normalized"
+    },
+    {
+      "path": "GrunbaumAffineDiametersConjecture/receipt.json",
+      "source_sha256": "ae7ad92531b792f6d7ccc049a8dc636fbcfcdf66a7b1a5da4504e4c79d0e7e23",
+      "source_lines": 2113,
+      "reader_sha256": "a250c986c9547a3bb3b14939b3bf061d2926b002ed7ed3189758a0aa5bfdfbca",
+      "reader_lines": 1950,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "46a784edb18feff802f2e598814a3cfe30d5525aaa9f223cd7f5a0ac2d14cc1f",
+      "source_lines": 48,
+      "reader_sha256": "13f9924558e0ae82514c95e48ce58765f030259324621c3e7603f5cc85e68523",
+      "reader_lines": 50,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "1f1ec560be39f9033c066ab7c5886eb7815d4fb935e5cc982c2f4726da5a6318",
+      "source_lines": 178,
+      "reader_sha256": "008294b033ab959afc249bd45b4e83dd2801d2c5d53df7e5429f6dca3eebc3e5",
+      "reader_lines": 175,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}
