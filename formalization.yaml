@@ -66,7 +66,7 @@ sources:
     type: paper
     location: "https://doi.org/10.1007/s10958-005-0413-7"
     relationship: background
-    note: "Journal of Mathematical Sciences 131 (2005), no. 1, 5401-5405 (transl. from Zap. Nauchn. Sem. POMI 299 (2003), https://www.mathnet.ru/eng/znsl1127), Theorem 3; chords of a fixed-point-free boundary involution cover the interior, giving no more than three affine diameters through one point of a general body in R^3."
+    note: "Journal of Mathematical Sciences 131 (2005), no. 1, 5401-5405 (transl. from Zap. Nauchn. Sem. POMI 299 (2003), https://www.mathnet.ru/eng/znsl1127). For a smooth convex body in R^3, Theorem 2 (p. 254 of the Russian original) gives at least three concurrent affine diameters through the contacts of a circumscribed box. Theorem 3 (p. 255) covers the interior of a topological ball by chords joining boundary points paired by a fixed-point-free involution. Neither theorem bounds the number of concurrent affine diameters from above."
   - title: "Measures of symmetry for convex sets"
     authors:
       - "Branko Grunbaum"
@@ -91,7 +91,7 @@ sources:
     type: paper
     location: "https://zbmath.org/4103862"
     relationship: background
-    note: "Soobshch. Akad. Nauk Gruz. SSR 132 (1988), no. 1, 33-35 (Zbl 0674.52002). Unrestricted general-body alternative: continuum of points on >= 3 affine diameters or a point on a continuum of affine diameters (zbMATH Open record and review verified; original article unread). Its proof, read as reproduced in Soltan 2005 (Result 6.3, p. 55), is the source of the persistence of the maximizing diameters used in Step 5."
+    note: "Soobshch. Akad. Nauk Gruz. SSR 132 (1988), no. 1, 33-35 (Zbl 0674.52002). Unrestricted general-body alternative: continuum of points on >= 3 affine diameters or a point on a continuum of affine diameters (zbMATH Open record and review verified; original article unread). Its proof, read as reproduced in Soltan 2005 (Result 6.3, p. 55), is the source of the persistence of the maximizing diameters used in Lemma B1 of sources/proof.md (Step 5 of the companion paper)."
   - title: "A theorem on affine diameters of convex polytopes"
     authors:
       - "H. Martini"

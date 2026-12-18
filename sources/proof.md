@@ -243,6 +243,10 @@ $\ell_1,\ell_2,\ell_3$. Take $a=u_1,b=u_2$ in A4. There is a fourth
 direction $\ell_4$ represented at level $c(0)$, with $|c(0)|<M$.
 These exhaust the roots.
 
+For the three maximizing directions we use the persistence argument
+of Soltan and Nguyên, as reproduced in Soltan's survey (Result 6.3,
+p. 55). The fourth direction comes from the pass level in A4.
+
 Choose disjoint small closed caps about the $u_i$, $1\le i\le3$, missing
 all three opposite caps, with projections inside the corresponding $W_i$.
 Write $D$ for the largest boundary value of $f_0$ on the three caps.
@@ -625,9 +629,18 @@ distinct affine diameters. Such balls exist by A2. $\square$
 
 ## Attribution and scope
 
-Neither proof uses the statements in this paragraph as hypotheses.
+Both proofs give the arguments they need. We credit the sources of the bounds and methods below.
 
-- The critical-set setting traces to V. L. Klee, *The Critical Set of a Convex Body*, Amer. J. Math. **75** (1953), 178, DOI `10.2307/2372627` (Crossref metadata verified; original 1953 journal text unread). Guo and Toth, Pacific Journal of Mathematics **292** (2018), 117–137, [abstract](https://doi.org/10.2140/pjm.2018.292.117), attribute to Klee the implication that for a convex body in dimension $d$ with minimum Minkowski ratio $r > d - 1$, at least $d + 1$ affine diameters meet at a critical point; the exact endpoint count $m \ge r + 1$ as proved here is not attributed to Klee on this secondary evidence alone.
+- V. L. Klee, *The Critical Set of a Convex Body*, Amer. J. Math. **75**
+  (1953), 178–188, DOI `10.2307/2372627`. We credit Klee with the
+  bound $m \ge r+1$ on the number of chords divided in the critical
+  ratio, following Soltan's survey (§5, pp. 53–54). The argument here
+  derives the bound directly. We checked the Crossref record and took
+  the page range from Soltan's reference [40]. The original article
+  remains unread. Guo and Toth, Pacific J. Math. **292** (2018), 117–137,
+  [abstract](https://doi.org/10.2140/pjm.2018.292.117), credit Klee
+  with the consequence that at least $d+1$ affine diameters meet at
+  a critical point when the minimum Minkowski ratio satisfies $r>d-1$.
 - The all-dimensional polytope case follows from Bárány, Hug and Schneider,
   [*Affine diameters of convex bodies*](https://arxiv.org/abs/1403.7158v2),
   Introduction and Theorem 1.1. For a full-dimensional polytope $P$ in
@@ -641,4 +654,14 @@ Neither proof uses the statements in this paragraph as hypotheses.
   Their Introduction gives infinitely many affine diameters through each
   point of a set of positive volume in this case. The boundary has zero
   volume since it lies in finitely many facet hyperplanes.
-- Grünbaum (1963, DOI `10.1090/pspum/007/0156259`, Crossref metadata verified, original volume unread; conjecture statement taken from Karasev `arXiv:1106.6176v1` Remark 2.5 and the Guo–Toth 2018 abstract) and Soltan's survey (*Expo. Math.* 23 (2005), 47–63; original paywalled text unread, secondary zbMATH metadata only) were not consulted in full text.
+- For Grünbaum (1963, DOI `10.1090/pspum/007/0156259`), we checked
+  Crossref metadata only. The original volume remains unread. We use
+  Karasev (`arXiv:1106.6176v1`, Remark 2.5) and the Guo–Toth abstract
+  for the conjecture.
+- V. Soltan, [*Affine diameters of convex bodies—a survey*](https://doi.org/10.1016/j.exmath.2005.01.019),
+  Expo. Math. **23** (2005), 47–63. We read §§1 and 5–6 (pp. 47–48,
+  53–57) and the references (pp. 61–63) in full. Result 6.3 (p. 55)
+  gives the Soltan–Nguyên alternative and its proof, the source of the
+  persistence argument in Lemma B1. For the original 1988 article we
+  checked the [zbMATH review](https://zbmath.org/4103862)
+  (Zbl 0674.52002). The article itself remains unread.
