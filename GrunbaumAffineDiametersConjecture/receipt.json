@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "GrunbaumAffineDiametersConjecture/Verify.lean",
-  "declarations_verified": 28,
-  "axioms_stdout_sha256": "408e5d187cca2dc88d76bdacedec4a71b03edef3b23593b243ac6b620f93b563",
+  "print_axioms_statements": 28,
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -97,535 +96,6 @@
       "unformalized": 0
     },
     "errors": []
-  },
-  "kernel_audit": {
-    "ok": true,
-    "theorem_types": {
-      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": "∀ {d : Nat} (K : Set (GrunbaumAffineDiametersConjecture.E d)),   GrunbaumAffineDiametersConjecture.IsConvexBody K →     Exists fun p => GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p",
-      "GrunbaumAffineDiametersConjecture.theoremA": "∀ (d : Nat),   instLENat.le 3 d →     ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)),       GrunbaumAffineDiametersConjecture.IsConvexBody K →         ∀ (p : GrunbaumAffineDiametersConjecture.E d),           GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p →             And (Set.instMembership.mem (interior K) p)               (instLEENat.le (Nat.cast 4)                 (Set.ofPred fun S =>                     And (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters K) S)                       (Set.instMembership.mem S p)).encard)",
-      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3",
-      "GrunbaumAffineDiametersConjecture.theoremB_local": "∀ (d : Nat),   instLENat.le 3 d →     ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)),       GrunbaumAffineDiametersConjecture.IsConvexBody K →         ∀ (p : GrunbaumAffineDiametersConjecture.E d),           GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p →             ∀ (U : Set (GrunbaumAffineDiametersConjecture.E d)),               IsOpen U →                 Set.instMembership.mem U p →                   Exists fun q =>                     And (Set.instMembership.mem (Set.instInter.inter U (interior K)) q)                       (instLEENat.le (Nat.cast 5)                         (Set.ofPred fun S =>                             And (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters K) S)                               (Set.instMembership.mem S q)).encard)",
-      "GrunbaumAffineDiametersConjecture.theoremB": "∀ (d : Nat),   instLENat.le 3 d →     ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)),       GrunbaumAffineDiametersConjecture.IsConvexBody K →         Exists fun q =>           And (Set.instMembership.mem (interior K) q)             (instLEENat.le (Nat.cast 5)               (Set.ofPred fun S =>                   And (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters K) S)                     (Set.instMembership.mem S q)).encard)",
-      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4",
-      "GrunbaumAffineDiametersConjecture.isAffineDiameter_iff_unit_normal": "∀ {d : Nat} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d},   Iff (GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b)     (And (Set.instMembership.mem K a)       (And (Set.instMembership.mem K b)         (Exists fun u =>           And (Eq ((PiLp.instNorm 2 fun x => Real).norm u) 1)             (And               (Real.instLT.lt ((PiLp.innerProductSpace fun x => Real).inner Real u b)                 ((PiLp.innerProductSpace fun x => Real).inner Real u a))               (∀ (x : GrunbaumAffineDiametersConjecture.E d),                 Set.instMembership.mem K x →                   And                     (Real.instLE.le ((PiLp.innerProductSpace fun x => Real).inner Real u b)                       ((PiLp.innerProductSpace fun x => Real).inner Real u x))                     (Real.instLE.le ((PiLp.innerProductSpace fun x => Real).inner Real u x)                       ((PiLp.innerProductSpace fun x => Real).inner Real u a)))))))",
-      "GrunbaumAffineDiametersConjecture.isAffineDiameter_comm": "∀ {d : Nat} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d},   Iff (GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b)     (GrunbaumAffineDiametersConjecture.IsAffineDiameter K b a)",
-      "GrunbaumAffineDiametersConjecture.IsAffineDiameter.ne": "∀ {d : Nat} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d},   GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b → Ne a b",
-      "GrunbaumAffineDiametersConjecture.isConvexBody_closedBall": "∀ {d : Nat}, GrunbaumAffineDiametersConjecture.IsConvexBody (Metric.closedBall 0 1)",
-      "GrunbaumAffineDiametersConjecture.isMinkowskiRatio_closedBall_zero": "∀ {d : Nat}, GrunbaumAffineDiametersConjecture.IsMinkowskiRatio (Metric.closedBall 0 1) 0 1",
-      "GrunbaumAffineDiametersConjecture.isMinkowskiCenter_closedBall": "∀ {d : Nat}, GrunbaumAffineDiametersConjecture.IsMinkowskiCenter (Metric.closedBall 0 1) 0",
-      "GrunbaumAffineDiametersConjecture.isAffineDiameter_closedBall": "∀ {d : Nat} {v : GrunbaumAffineDiametersConjecture.E d},   Eq ((PiLp.instNorm 2 fun x => Real).norm v) 1 →     GrunbaumAffineDiametersConjecture.IsAffineDiameter (Metric.closedBall 0 1) v       (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg v)",
-      "GrunbaumAffineDiametersConjecture.segment_mem_diametersThrough_zero": "∀ {d : Nat} {v : GrunbaumAffineDiametersConjecture.E d},   Eq ((PiLp.instNorm 2 fun x => Real).norm v) 1 →     Set.instMembership.mem       (Set.ofPred fun S =>         And (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters (Metric.closedBall 0 1)) S)           (Set.instMembership.mem S 0))       (segment Real v (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg v))",
-      "GrunbaumAffineDiametersConjecture.conjecture2_conclusion_closedBall": "instLEENat.le (instHAdd.hAdd 2 1).cast   (Set.ofPred fun S =>       And (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters (Metric.closedBall 0 1)) S)         (Set.instMembership.mem S 0)).encard",
-      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter_nonvacuous": "Exists fun d => Exists fun K => Exists fun x => True",
-      "GrunbaumAffineDiametersConjecture.theoremA_nonvacuous": "Exists fun d => Exists fun x => Exists fun K => Exists fun x => Exists fun p => Exists fun x => True",
-      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3_nonvacuous": "Exists fun K => Exists fun x => True",
-      "GrunbaumAffineDiametersConjecture.theoremB_local_nonvacuous": "Exists fun d =>   Exists fun x =>     Exists fun K => Exists fun x => Exists fun p => Exists fun x => Exists fun U => Exists fun x => Exists fun x => True",
-      "GrunbaumAffineDiametersConjecture.theoremB_nonvacuous": "Exists fun d => Exists fun x => Exists fun K => Exists fun x => True",
-      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4_nonvacuous": "Exists fun K => Exists fun x => True",
-      "GrunbaumAffineDiametersConjecture.not_isConvexBody_empty": "∀ {d : Nat}, Not (GrunbaumAffineDiametersConjecture.IsConvexBody Set.instEmptyCollection.emptyCollection)",
-      "GrunbaumAffineDiametersConjecture.not_isAffineDiameter_self": "∀ {d : Nat} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a : GrunbaumAffineDiametersConjecture.E d},   Not (GrunbaumAffineDiametersConjecture.IsAffineDiameter K a a)",
-      "GrunbaumAffineDiametersConjecture.not_isMinkowskiRatio_lt_one": "∀ {d : Nat} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {p : GrunbaumAffineDiametersConjecture.E d} {r : Real},   Real.instLT.lt r 1 → Not (GrunbaumAffineDiametersConjecture.IsMinkowskiRatio K p r)",
-      "GrunbaumAffineDiametersConjecture.not_isMinkowskiCenter_empty": "∀ {d : Nat}, Not (GrunbaumAffineDiametersConjecture.IsMinkowskiCenter Set.instEmptyCollection.emptyCollection 0)",
-      "GrunbaumAffineDiametersConjecture.not_mem_affineDiameters_empty": "∀ {d : Nat} {S : Set (GrunbaumAffineDiametersConjecture.E d)},   Not     (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters Set.instEmptyCollection.emptyCollection)       S)",
-      "GrunbaumAffineDiametersConjecture.conjecture_three_holds": "GrunbaumAffineDiametersConjecture.Conjecture 3",
-      "GrunbaumAffineDiametersConjecture.not_conjecture_zero": "Not (GrunbaumAffineDiametersConjecture.Conjecture 0)"
-    },
-    "verify_axiom_queries_count": 28,
-    "trusted_definition_surface": [
-      "GrunbaumAffineDiametersConjecture.Conjecture (GrunbaumAffineDiametersConjecture.Spec)",
-      "GrunbaumAffineDiametersConjecture.E (GrunbaumAffineDiametersConjecture.Spec)",
-      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3 (GrunbaumAffineDiametersConjecture.Spec)",
-      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4 (GrunbaumAffineDiametersConjecture.Spec)",
-      "GrunbaumAffineDiametersConjecture.IsAffineDiameter (GrunbaumAffineDiametersConjecture.Spec)",
-      "GrunbaumAffineDiametersConjecture.IsConvexBody (GrunbaumAffineDiametersConjecture.Spec)",
-      "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter (GrunbaumAffineDiametersConjecture.Spec)",
-      "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio (GrunbaumAffineDiametersConjecture.Spec)",
-      "GrunbaumAffineDiametersConjecture.affineDiameters (GrunbaumAffineDiametersConjecture.Spec)"
-    ],
-    "custom_definition_count": 9,
-    "spec_comparator_checked": 15,
-    "spec_comparator_theorems_checked": 6,
-    "spec_comparator_definitions_checked": 9,
-    "spec_mismatches": []
-  },
-  "kernel_fidelity": {
-    "ok": true,
-    "errors": [],
-    "spec_module": "Challenge",
-    "statements": {
-      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": "∀ {d : ℕ} (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∃ (p : GrunbaumAffineDiametersConjecture.E d), GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p",
-      "GrunbaumAffineDiametersConjecture.theoremA": "∀ (d : ℕ), 3 ≤ d → ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∀ (p : GrunbaumAffineDiametersConjecture.E d), GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p → p ∈ interior K ∧ ↑4 ≤ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ p ∈ S}.encard",
-      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3",
-      "GrunbaumAffineDiametersConjecture.theoremB_local": "∀ (d : ℕ), 3 ≤ d → ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∀ (p : GrunbaumAffineDiametersConjecture.E d), GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p → ∀ (U : Set (GrunbaumAffineDiametersConjecture.E d)), IsOpen U → p ∈ U → ∃ q ∈ U ∩ interior K, ↑5 ≤ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ q ∈ S}.encard",
-      "GrunbaumAffineDiametersConjecture.theoremB": "∀ (d : ℕ), 3 ≤ d → ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∃ q ∈ interior K, ↑5 ≤ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ q ∈ S}.encard",
-      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4"
-    },
-    "statement_sha256": {
-      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": "bb2c648d90f74b8695a2c6c29a6af3ad6696c8ec3fc64405920a242ad213d909",
-      "GrunbaumAffineDiametersConjecture.theoremA": "cc972b693ff121c42527faa81e2013fbc0413b9514cda9d58a64c3042d901a4b",
-      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": "ae8582f5ccb811b2f044761fdb40754e65210f80b0de8b61fdb507b2f480cdcc",
-      "GrunbaumAffineDiametersConjecture.theoremB_local": "2a3e97baa73d691a91b045af73125afd49199054420b77781086c72adae4180f",
-      "GrunbaumAffineDiametersConjecture.theoremB": "1823bba4250cbdf99c6661aea650652c717e55f5c599d4e4130994a6082a0aa6",
-      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": "a7bcdaa8cf7250e574b6bc9eeb07ca0425e10a106d7b4163928829ff043d3915"
-    },
-    "binders": {
-      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": 3,
-      "GrunbaumAffineDiametersConjecture.theoremA": 6,
-      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": 2,
-      "GrunbaumAffineDiametersConjecture.theoremB_local": 9,
-      "GrunbaumAffineDiametersConjecture.theoremB": 4,
-      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": 2
-    },
-    "witness_coverage": {
-      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": "required",
-      "GrunbaumAffineDiametersConjecture.theoremA": "required",
-      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": "required",
-      "GrunbaumAffineDiametersConjecture.theoremB_local": "required",
-      "GrunbaumAffineDiametersConjecture.theoremB": "required",
-      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": "required"
-    },
-    "nonvacuity": {
-      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": "∃ (d : ℕ) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True",
-      "GrunbaumAffineDiametersConjecture.theoremA": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K) (p : GrunbaumAffineDiametersConjecture.E d) (_ : GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p), True",
-      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": "∃ (K : Set (GrunbaumAffineDiametersConjecture.E 3)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True",
-      "GrunbaumAffineDiametersConjecture.theoremB_local": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K) (p : GrunbaumAffineDiametersConjecture.E d) (_ : GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p) (U : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : IsOpen U) (_ : p ∈ U), True",
-      "GrunbaumAffineDiametersConjecture.theoremB": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True",
-      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": "∃ (K : Set (GrunbaumAffineDiametersConjecture.E 4)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True"
-    },
-    "witnesses": {
-      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": [
-        "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter_nonvacuous"
-      ],
-      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": [
-        "GrunbaumAffineDiametersConjecture.grunbaumConjecture3_nonvacuous"
-      ],
-      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": [
-        "GrunbaumAffineDiametersConjecture.grunbaumConjecture4_nonvacuous"
-      ],
-      "GrunbaumAffineDiametersConjecture.theoremA": [
-        "GrunbaumAffineDiametersConjecture.theoremA_nonvacuous"
-      ],
-      "GrunbaumAffineDiametersConjecture.theoremB": [
-        "GrunbaumAffineDiametersConjecture.theoremB_nonvacuous"
-      ],
-      "GrunbaumAffineDiametersConjecture.theoremB_local": [
-        "GrunbaumAffineDiametersConjecture.theoremB_local_nonvacuous"
-      ]
-    },
-    "surface": [
-      "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter",
-      "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio",
-      "GrunbaumAffineDiametersConjecture.E",
-      "GrunbaumAffineDiametersConjecture.IsConvexBody",
-      "GrunbaumAffineDiametersConjecture.affineDiameters",
-      "GrunbaumAffineDiametersConjecture.IsAffineDiameter",
-      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3",
-      "GrunbaumAffineDiametersConjecture.Conjecture",
-      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4"
-    ],
-    "domain_model_surface": [
-      "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter",
-      "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio",
-      "GrunbaumAffineDiametersConjecture.E",
-      "GrunbaumAffineDiametersConjecture.IsConvexBody",
-      "GrunbaumAffineDiametersConjecture.affineDiameters",
-      "GrunbaumAffineDiametersConjecture.IsAffineDiameter",
-      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3",
-      "GrunbaumAffineDiametersConjecture.Conjecture",
-      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4"
-    ],
-    "footguns": [
-      {
-        "file": "Challenge",
-        "line": null,
-        "kind": "junk_value_api",
-        "declaration": "GrunbaumAffineDiametersConjecture.Conjecture",
-        "details": [
-          "Set.encard"
-        ],
-        "source": "kernel"
-      },
-      {
-        "file": "Challenge",
-        "line": null,
-        "kind": "junk_value_api",
-        "declaration": "GrunbaumAffineDiametersConjecture.theoremA",
-        "details": [
-          "Set.encard"
-        ],
-        "source": "kernel"
-      },
-      {
-        "file": "Challenge",
-        "line": null,
-        "kind": "junk_value_api",
-        "declaration": "GrunbaumAffineDiametersConjecture.theoremB",
-        "details": [
-          "Set.encard"
-        ],
-        "source": "kernel"
-      },
-      {
-        "file": "Challenge",
-        "line": null,
-        "kind": "junk_value_api",
-        "declaration": "GrunbaumAffineDiametersConjecture.theoremB_local",
-        "details": [
-          "Set.encard"
-        ],
-        "source": "kernel"
-      }
-    ],
-    "orphan_instances": [],
-    "sanity_theorems": [
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.E",
-          "GrunbaumAffineDiametersConjecture.IsConvexBody"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.theoremB_nonvacuous",
-        "statement": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio",
-          "GrunbaumAffineDiametersConjecture.E"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.isMinkowskiRatio_closedBall_zero",
-        "statement": "∀ {d : ℕ}, GrunbaumAffineDiametersConjecture.IsMinkowskiRatio (Metric.closedBall 0 1) 0 1"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter",
-          "GrunbaumAffineDiametersConjecture.E"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.isMinkowskiCenter_closedBall",
-        "statement": "∀ {d : ℕ}, GrunbaumAffineDiametersConjecture.IsMinkowskiCenter (Metric.closedBall 0 1) 0"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.E",
-          "GrunbaumAffineDiametersConjecture.affineDiameters"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.conjecture2_conclusion_closedBall",
-        "statement": "↑(2 + 1) ≤ {S : Set (GrunbaumAffineDiametersConjecture.E 2) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters (Metric.closedBall 0 1) ∧ 0 ∈ S}.encard"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "negative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.IsAffineDiameter"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.not_isAffineDiameter_self",
-        "statement": "∀ {d : ℕ} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a : GrunbaumAffineDiametersConjecture.E d}, ¬GrunbaumAffineDiametersConjecture.IsAffineDiameter K a a"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "negative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.IsConvexBody",
-          "GrunbaumAffineDiametersConjecture.E"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.not_isConvexBody_empty",
-        "statement": "∀ {d : ℕ}, ¬GrunbaumAffineDiametersConjecture.IsConvexBody ∅"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.E",
-          "GrunbaumAffineDiametersConjecture.IsConvexBody",
-          "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.theoremA_nonvacuous",
-        "statement": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K) (p : GrunbaumAffineDiametersConjecture.E d) (_ : GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p), True"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "negative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.E",
-          "GrunbaumAffineDiametersConjecture.affineDiameters"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.not_mem_affineDiameters_empty",
-        "statement": "∀ {d : ℕ} {S : Set (GrunbaumAffineDiametersConjecture.E d)}, S ∉ GrunbaumAffineDiametersConjecture.affineDiameters ∅"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.E",
-          "GrunbaumAffineDiametersConjecture.affineDiameters"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.segment_mem_diametersThrough_zero",
-        "statement": "∀ {d : ℕ} {v : GrunbaumAffineDiametersConjecture.E d}, ‖v‖ = 1 → segment ℝ v (-v) ∈ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters (Metric.closedBall 0 1) ∧ 0 ∈ S}"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.IsConvexBody",
-          "GrunbaumAffineDiametersConjecture.E"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.isConvexBody_closedBall",
-        "statement": "∀ {d : ℕ}, GrunbaumAffineDiametersConjecture.IsConvexBody (Metric.closedBall 0 1)"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.E",
-          "GrunbaumAffineDiametersConjecture.IsConvexBody"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.grunbaumConjecture4_nonvacuous",
-        "statement": "∃ (K : Set (GrunbaumAffineDiametersConjecture.E 4)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.Conjecture"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.conjecture_three_holds",
-        "statement": "GrunbaumAffineDiametersConjecture.Conjecture 3"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.IsAffineDiameter"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.isAffineDiameter_comm",
-        "statement": "∀ {d : ℕ} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d}, GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b ↔ GrunbaumAffineDiametersConjecture.IsAffineDiameter K b a"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.E",
-          "GrunbaumAffineDiametersConjecture.IsConvexBody"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.grunbaumConjecture3_nonvacuous",
-        "statement": "∃ (K : Set (GrunbaumAffineDiametersConjecture.E 3)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "negative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.Conjecture"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.not_conjecture_zero",
-        "statement": "¬GrunbaumAffineDiametersConjecture.Conjecture 0"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.IsAffineDiameter",
-          "GrunbaumAffineDiametersConjecture.E"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.isAffineDiameter_closedBall",
-        "statement": "∀ {d : ℕ} {v : GrunbaumAffineDiametersConjecture.E d}, ‖v‖ = 1 → GrunbaumAffineDiametersConjecture.IsAffineDiameter (Metric.closedBall 0 1) v (-v)"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "negative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.not_isMinkowskiRatio_lt_one",
-        "statement": "∀ {d : ℕ} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {p : GrunbaumAffineDiametersConjecture.E d} {r : ℝ}, r < 1 → ¬GrunbaumAffineDiametersConjecture.IsMinkowskiRatio K p r"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.IsAffineDiameter",
-          "GrunbaumAffineDiametersConjecture.E"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.isAffineDiameter_iff_unit_normal",
-        "statement": "∀ {d : ℕ} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d}, GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b ↔ a ∈ K ∧ b ∈ K ∧ ∃ (u : GrunbaumAffineDiametersConjecture.E d), ‖u‖ = 1 ∧ inner ℝ u b < inner ℝ u a ∧ ∀ x ∈ K, inner ℝ u b ≤ inner ℝ u x ∧ inner ℝ u x ≤ inner ℝ u a"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "negative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.E"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.IsAffineDiameter.ne",
-        "statement": "∀ {d : ℕ} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d}, GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b → a ≠ b"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "negative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter",
-          "GrunbaumAffineDiametersConjecture.E"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.not_isMinkowskiCenter_empty",
-        "statement": "∀ {d : ℕ}, ¬GrunbaumAffineDiametersConjecture.IsMinkowskiCenter ∅ 0"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.E",
-          "GrunbaumAffineDiametersConjecture.IsConvexBody",
-          "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.theoremB_local_nonvacuous",
-        "statement": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K) (p : GrunbaumAffineDiametersConjecture.E d) (_ : GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p) (U : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : IsOpen U) (_ : p ∈ U), True"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "GrunbaumAffineDiametersConjecture.E",
-          "GrunbaumAffineDiametersConjecture.IsConvexBody"
-        ],
-        "name": "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter_nonvacuous",
-        "statement": "∃ (d : ℕ) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True"
-      }
-    ],
-    "definition_tests": {
-      "affirmative": [
-        "GrunbaumAffineDiametersConjecture.conjecture2_conclusion_closedBall",
-        "GrunbaumAffineDiametersConjecture.conjecture_three_holds",
-        "GrunbaumAffineDiametersConjecture.isAffineDiameter_closedBall",
-        "GrunbaumAffineDiametersConjecture.isAffineDiameter_comm",
-        "GrunbaumAffineDiametersConjecture.isAffineDiameter_iff_unit_normal",
-        "GrunbaumAffineDiametersConjecture.isConvexBody_closedBall",
-        "GrunbaumAffineDiametersConjecture.isMinkowskiCenter_closedBall",
-        "GrunbaumAffineDiametersConjecture.isMinkowskiRatio_closedBall_zero",
-        "GrunbaumAffineDiametersConjecture.segment_mem_diametersThrough_zero"
-      ],
-      "negative": [
-        "GrunbaumAffineDiametersConjecture.not_conjecture_zero",
-        "GrunbaumAffineDiametersConjecture.not_isAffineDiameter_self",
-        "GrunbaumAffineDiametersConjecture.not_isConvexBody_empty",
-        "GrunbaumAffineDiametersConjecture.not_isMinkowskiCenter_empty",
-        "GrunbaumAffineDiametersConjecture.not_isMinkowskiRatio_lt_one",
-        "GrunbaumAffineDiametersConjecture.not_mem_affineDiameters_empty"
-      ]
-    }
   },
   "target": "GrunbaumAffineDiametersConjecture",
   "spec_file": "Challenge.lean",
@@ -1946,5 +1416,536 @@
     "positive_tests": 9,
     "negative_tests": 6,
     "errors": []
+  },
+  "declarations_verified": 28,
+  "axioms_stdout_sha256": "408e5d187cca2dc88d76bdacedec4a71b03edef3b23593b243ac6b620f93b563",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": "∀ {d : Nat} (K : Set (GrunbaumAffineDiametersConjecture.E d)),   GrunbaumAffineDiametersConjecture.IsConvexBody K →     Exists fun p => GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p",
+      "GrunbaumAffineDiametersConjecture.theoremA": "∀ (d : Nat),   instLENat.le 3 d →     ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)),       GrunbaumAffineDiametersConjecture.IsConvexBody K →         ∀ (p : GrunbaumAffineDiametersConjecture.E d),           GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p →             And (Set.instMembership.mem (interior K) p)               (instLEENat.le (Nat.cast 4)                 (Set.ofPred fun S =>                     And (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters K) S)                       (Set.instMembership.mem S p)).encard)",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3",
+      "GrunbaumAffineDiametersConjecture.theoremB_local": "∀ (d : Nat),   instLENat.le 3 d →     ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)),       GrunbaumAffineDiametersConjecture.IsConvexBody K →         ∀ (p : GrunbaumAffineDiametersConjecture.E d),           GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p →             ∀ (U : Set (GrunbaumAffineDiametersConjecture.E d)),               IsOpen U →                 Set.instMembership.mem U p →                   Exists fun q =>                     And (Set.instMembership.mem (Set.instInter.inter U (interior K)) q)                       (instLEENat.le (Nat.cast 5)                         (Set.ofPred fun S =>                             And (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters K) S)                               (Set.instMembership.mem S q)).encard)",
+      "GrunbaumAffineDiametersConjecture.theoremB": "∀ (d : Nat),   instLENat.le 3 d →     ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)),       GrunbaumAffineDiametersConjecture.IsConvexBody K →         Exists fun q =>           And (Set.instMembership.mem (interior K) q)             (instLEENat.le (Nat.cast 5)               (Set.ofPred fun S =>                   And (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters K) S)                     (Set.instMembership.mem S q)).encard)",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4",
+      "GrunbaumAffineDiametersConjecture.isAffineDiameter_iff_unit_normal": "∀ {d : Nat} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d},   Iff (GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b)     (And (Set.instMembership.mem K a)       (And (Set.instMembership.mem K b)         (Exists fun u =>           And (Eq ((PiLp.instNorm 2 fun x => Real).norm u) 1)             (And               (Real.instLT.lt ((PiLp.innerProductSpace fun x => Real).inner Real u b)                 ((PiLp.innerProductSpace fun x => Real).inner Real u a))               (∀ (x : GrunbaumAffineDiametersConjecture.E d),                 Set.instMembership.mem K x →                   And                     (Real.instLE.le ((PiLp.innerProductSpace fun x => Real).inner Real u b)                       ((PiLp.innerProductSpace fun x => Real).inner Real u x))                     (Real.instLE.le ((PiLp.innerProductSpace fun x => Real).inner Real u x)                       ((PiLp.innerProductSpace fun x => Real).inner Real u a)))))))",
+      "GrunbaumAffineDiametersConjecture.isAffineDiameter_comm": "∀ {d : Nat} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d},   Iff (GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b)     (GrunbaumAffineDiametersConjecture.IsAffineDiameter K b a)",
+      "GrunbaumAffineDiametersConjecture.IsAffineDiameter.ne": "∀ {d : Nat} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d},   GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b → Ne a b",
+      "GrunbaumAffineDiametersConjecture.isConvexBody_closedBall": "∀ {d : Nat}, GrunbaumAffineDiametersConjecture.IsConvexBody (Metric.closedBall 0 1)",
+      "GrunbaumAffineDiametersConjecture.isMinkowskiRatio_closedBall_zero": "∀ {d : Nat}, GrunbaumAffineDiametersConjecture.IsMinkowskiRatio (Metric.closedBall 0 1) 0 1",
+      "GrunbaumAffineDiametersConjecture.isMinkowskiCenter_closedBall": "∀ {d : Nat}, GrunbaumAffineDiametersConjecture.IsMinkowskiCenter (Metric.closedBall 0 1) 0",
+      "GrunbaumAffineDiametersConjecture.isAffineDiameter_closedBall": "∀ {d : Nat} {v : GrunbaumAffineDiametersConjecture.E d},   Eq ((PiLp.instNorm 2 fun x => Real).norm v) 1 →     GrunbaumAffineDiametersConjecture.IsAffineDiameter (Metric.closedBall 0 1) v       (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg v)",
+      "GrunbaumAffineDiametersConjecture.segment_mem_diametersThrough_zero": "∀ {d : Nat} {v : GrunbaumAffineDiametersConjecture.E d},   Eq ((PiLp.instNorm 2 fun x => Real).norm v) 1 →     Set.instMembership.mem       (Set.ofPred fun S =>         And (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters (Metric.closedBall 0 1)) S)           (Set.instMembership.mem S 0))       (segment Real v (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg v))",
+      "GrunbaumAffineDiametersConjecture.conjecture2_conclusion_closedBall": "instLEENat.le (instHAdd.hAdd 2 1).cast   (Set.ofPred fun S =>       And (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters (Metric.closedBall 0 1)) S)         (Set.instMembership.mem S 0)).encard",
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter_nonvacuous": "Exists fun d => Exists fun K => Exists fun x => True",
+      "GrunbaumAffineDiametersConjecture.theoremA_nonvacuous": "Exists fun d => Exists fun x => Exists fun K => Exists fun x => Exists fun p => Exists fun x => True",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3_nonvacuous": "Exists fun K => Exists fun x => True",
+      "GrunbaumAffineDiametersConjecture.theoremB_local_nonvacuous": "Exists fun d =>   Exists fun x =>     Exists fun K => Exists fun x => Exists fun p => Exists fun x => Exists fun U => Exists fun x => Exists fun x => True",
+      "GrunbaumAffineDiametersConjecture.theoremB_nonvacuous": "Exists fun d => Exists fun x => Exists fun K => Exists fun x => True",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4_nonvacuous": "Exists fun K => Exists fun x => True",
+      "GrunbaumAffineDiametersConjecture.not_isConvexBody_empty": "∀ {d : Nat}, Not (GrunbaumAffineDiametersConjecture.IsConvexBody Set.instEmptyCollection.emptyCollection)",
+      "GrunbaumAffineDiametersConjecture.not_isAffineDiameter_self": "∀ {d : Nat} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a : GrunbaumAffineDiametersConjecture.E d},   Not (GrunbaumAffineDiametersConjecture.IsAffineDiameter K a a)",
+      "GrunbaumAffineDiametersConjecture.not_isMinkowskiRatio_lt_one": "∀ {d : Nat} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {p : GrunbaumAffineDiametersConjecture.E d} {r : Real},   Real.instLT.lt r 1 → Not (GrunbaumAffineDiametersConjecture.IsMinkowskiRatio K p r)",
+      "GrunbaumAffineDiametersConjecture.not_isMinkowskiCenter_empty": "∀ {d : Nat}, Not (GrunbaumAffineDiametersConjecture.IsMinkowskiCenter Set.instEmptyCollection.emptyCollection 0)",
+      "GrunbaumAffineDiametersConjecture.not_mem_affineDiameters_empty": "∀ {d : Nat} {S : Set (GrunbaumAffineDiametersConjecture.E d)},   Not     (Set.instMembership.mem (GrunbaumAffineDiametersConjecture.affineDiameters Set.instEmptyCollection.emptyCollection)       S)",
+      "GrunbaumAffineDiametersConjecture.conjecture_three_holds": "GrunbaumAffineDiametersConjecture.Conjecture 3",
+      "GrunbaumAffineDiametersConjecture.not_conjecture_zero": "Not (GrunbaumAffineDiametersConjecture.Conjecture 0)"
+    },
+    "verify_axiom_queries_count": 28,
+    "trusted_definition_surface": [
+      "GrunbaumAffineDiametersConjecture.Conjecture (GrunbaumAffineDiametersConjecture.Spec)",
+      "GrunbaumAffineDiametersConjecture.E (GrunbaumAffineDiametersConjecture.Spec)",
+      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3 (GrunbaumAffineDiametersConjecture.Spec)",
+      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4 (GrunbaumAffineDiametersConjecture.Spec)",
+      "GrunbaumAffineDiametersConjecture.IsAffineDiameter (GrunbaumAffineDiametersConjecture.Spec)",
+      "GrunbaumAffineDiametersConjecture.IsConvexBody (GrunbaumAffineDiametersConjecture.Spec)",
+      "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter (GrunbaumAffineDiametersConjecture.Spec)",
+      "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio (GrunbaumAffineDiametersConjecture.Spec)",
+      "GrunbaumAffineDiametersConjecture.affineDiameters (GrunbaumAffineDiametersConjecture.Spec)"
+    ],
+    "custom_definition_count": 9,
+    "spec_comparator_checked": 15,
+    "spec_comparator_theorems_checked": 6,
+    "spec_comparator_definitions_checked": 9,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": "∀ {d : ℕ} (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∃ (p : GrunbaumAffineDiametersConjecture.E d), GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p",
+      "GrunbaumAffineDiametersConjecture.theoremA": "∀ (d : ℕ), 3 ≤ d → ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∀ (p : GrunbaumAffineDiametersConjecture.E d), GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p → p ∈ interior K ∧ ↑4 ≤ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ p ∈ S}.encard",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3",
+      "GrunbaumAffineDiametersConjecture.theoremB_local": "∀ (d : ℕ), 3 ≤ d → ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∀ (p : GrunbaumAffineDiametersConjecture.E d), GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p → ∀ (U : Set (GrunbaumAffineDiametersConjecture.E d)), IsOpen U → p ∈ U → ∃ q ∈ U ∩ interior K, ↑5 ≤ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ q ∈ S}.encard",
+      "GrunbaumAffineDiametersConjecture.theoremB": "∀ (d : ℕ), 3 ≤ d → ∀ (K : Set (GrunbaumAffineDiametersConjecture.E d)), GrunbaumAffineDiametersConjecture.IsConvexBody K → ∃ q ∈ interior K, ↑5 ≤ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters K ∧ q ∈ S}.encard",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4"
+    },
+    "statement_sha256": {
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": "bb2c648d90f74b8695a2c6c29a6af3ad6696c8ec3fc64405920a242ad213d909",
+      "GrunbaumAffineDiametersConjecture.theoremA": "cc972b693ff121c42527faa81e2013fbc0413b9514cda9d58a64c3042d901a4b",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": "ae8582f5ccb811b2f044761fdb40754e65210f80b0de8b61fdb507b2f480cdcc",
+      "GrunbaumAffineDiametersConjecture.theoremB_local": "2a3e97baa73d691a91b045af73125afd49199054420b77781086c72adae4180f",
+      "GrunbaumAffineDiametersConjecture.theoremB": "1823bba4250cbdf99c6661aea650652c717e55f5c599d4e4130994a6082a0aa6",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": "a7bcdaa8cf7250e574b6bc9eeb07ca0425e10a106d7b4163928829ff043d3915"
+    },
+    "binders": {
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": 3,
+      "GrunbaumAffineDiametersConjecture.theoremA": 6,
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": 2,
+      "GrunbaumAffineDiametersConjecture.theoremB_local": 9,
+      "GrunbaumAffineDiametersConjecture.theoremB": 4,
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": 2
+    },
+    "witness_coverage": {
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": "required",
+      "GrunbaumAffineDiametersConjecture.theoremA": "required",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": "required",
+      "GrunbaumAffineDiametersConjecture.theoremB_local": "required",
+      "GrunbaumAffineDiametersConjecture.theoremB": "required",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": "required"
+    },
+    "nonvacuity": {
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": "∃ (d : ℕ) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True",
+      "GrunbaumAffineDiametersConjecture.theoremA": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K) (p : GrunbaumAffineDiametersConjecture.E d) (_ : GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p), True",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": "∃ (K : Set (GrunbaumAffineDiametersConjecture.E 3)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True",
+      "GrunbaumAffineDiametersConjecture.theoremB_local": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K) (p : GrunbaumAffineDiametersConjecture.E d) (_ : GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p) (U : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : IsOpen U) (_ : p ∈ U), True",
+      "GrunbaumAffineDiametersConjecture.theoremB": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True",
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": "∃ (K : Set (GrunbaumAffineDiametersConjecture.E 4)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True"
+    },
+    "witnesses": {
+      "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter": [
+        "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter_nonvacuous"
+      ],
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture3": [
+        "GrunbaumAffineDiametersConjecture.grunbaumConjecture3_nonvacuous"
+      ],
+      "GrunbaumAffineDiametersConjecture.grunbaumConjecture4": [
+        "GrunbaumAffineDiametersConjecture.grunbaumConjecture4_nonvacuous"
+      ],
+      "GrunbaumAffineDiametersConjecture.theoremA": [
+        "GrunbaumAffineDiametersConjecture.theoremA_nonvacuous"
+      ],
+      "GrunbaumAffineDiametersConjecture.theoremB": [
+        "GrunbaumAffineDiametersConjecture.theoremB_nonvacuous"
+      ],
+      "GrunbaumAffineDiametersConjecture.theoremB_local": [
+        "GrunbaumAffineDiametersConjecture.theoremB_local_nonvacuous"
+      ]
+    },
+    "surface": [
+      "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter",
+      "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio",
+      "GrunbaumAffineDiametersConjecture.E",
+      "GrunbaumAffineDiametersConjecture.IsConvexBody",
+      "GrunbaumAffineDiametersConjecture.affineDiameters",
+      "GrunbaumAffineDiametersConjecture.IsAffineDiameter",
+      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3",
+      "GrunbaumAffineDiametersConjecture.Conjecture",
+      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4"
+    ],
+    "domain_model_surface": [
+      "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter",
+      "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio",
+      "GrunbaumAffineDiametersConjecture.E",
+      "GrunbaumAffineDiametersConjecture.IsConvexBody",
+      "GrunbaumAffineDiametersConjecture.affineDiameters",
+      "GrunbaumAffineDiametersConjecture.IsAffineDiameter",
+      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture3",
+      "GrunbaumAffineDiametersConjecture.Conjecture",
+      "GrunbaumAffineDiametersConjecture.GrunbaumConjecture4"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "GrunbaumAffineDiametersConjecture.Conjecture",
+        "details": [
+          "Set.encard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "GrunbaumAffineDiametersConjecture.theoremA",
+        "details": [
+          "Set.encard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "GrunbaumAffineDiametersConjecture.theoremB",
+        "details": [
+          "Set.encard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "GrunbaumAffineDiametersConjecture.theoremB_local",
+        "details": [
+          "Set.encard"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.IsConvexBody"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.theoremB_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio",
+          "GrunbaumAffineDiametersConjecture.E"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.isMinkowskiRatio_closedBall_zero",
+        "statement": "∀ {d : ℕ}, GrunbaumAffineDiametersConjecture.IsMinkowskiRatio (Metric.closedBall 0 1) 0 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter",
+          "GrunbaumAffineDiametersConjecture.E"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.isMinkowskiCenter_closedBall",
+        "statement": "∀ {d : ℕ}, GrunbaumAffineDiametersConjecture.IsMinkowskiCenter (Metric.closedBall 0 1) 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.affineDiameters"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.conjecture2_conclusion_closedBall",
+        "statement": "↑(2 + 1) ≤ {S : Set (GrunbaumAffineDiametersConjecture.E 2) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters (Metric.closedBall 0 1) ∧ 0 ∈ S}.encard"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsAffineDiameter"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.not_isAffineDiameter_self",
+        "statement": "∀ {d : ℕ} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a : GrunbaumAffineDiametersConjecture.E d}, ¬GrunbaumAffineDiametersConjecture.IsAffineDiameter K a a"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsConvexBody",
+          "GrunbaumAffineDiametersConjecture.E"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.not_isConvexBody_empty",
+        "statement": "∀ {d : ℕ}, ¬GrunbaumAffineDiametersConjecture.IsConvexBody ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.IsConvexBody",
+          "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.theoremA_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K) (p : GrunbaumAffineDiametersConjecture.E d) (_ : GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.affineDiameters"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.not_mem_affineDiameters_empty",
+        "statement": "∀ {d : ℕ} {S : Set (GrunbaumAffineDiametersConjecture.E d)}, S ∉ GrunbaumAffineDiametersConjecture.affineDiameters ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.affineDiameters"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.segment_mem_diametersThrough_zero",
+        "statement": "∀ {d : ℕ} {v : GrunbaumAffineDiametersConjecture.E d}, ‖v‖ = 1 → segment ℝ v (-v) ∈ {S : Set (GrunbaumAffineDiametersConjecture.E d) | S ∈ GrunbaumAffineDiametersConjecture.affineDiameters (Metric.closedBall 0 1) ∧ 0 ∈ S}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsConvexBody",
+          "GrunbaumAffineDiametersConjecture.E"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.isConvexBody_closedBall",
+        "statement": "∀ {d : ℕ}, GrunbaumAffineDiametersConjecture.IsConvexBody (Metric.closedBall 0 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.IsConvexBody"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.grunbaumConjecture4_nonvacuous",
+        "statement": "∃ (K : Set (GrunbaumAffineDiametersConjecture.E 4)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.Conjecture"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.conjecture_three_holds",
+        "statement": "GrunbaumAffineDiametersConjecture.Conjecture 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsAffineDiameter"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.isAffineDiameter_comm",
+        "statement": "∀ {d : ℕ} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d}, GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b ↔ GrunbaumAffineDiametersConjecture.IsAffineDiameter K b a"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.IsConvexBody"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.grunbaumConjecture3_nonvacuous",
+        "statement": "∃ (K : Set (GrunbaumAffineDiametersConjecture.E 3)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.Conjecture"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.not_conjecture_zero",
+        "statement": "¬GrunbaumAffineDiametersConjecture.Conjecture 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsAffineDiameter",
+          "GrunbaumAffineDiametersConjecture.E"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.isAffineDiameter_closedBall",
+        "statement": "∀ {d : ℕ} {v : GrunbaumAffineDiametersConjecture.E d}, ‖v‖ = 1 → GrunbaumAffineDiametersConjecture.IsAffineDiameter (Metric.closedBall 0 1) v (-v)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.not_isMinkowskiRatio_lt_one",
+        "statement": "∀ {d : ℕ} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {p : GrunbaumAffineDiametersConjecture.E d} {r : ℝ}, r < 1 → ¬GrunbaumAffineDiametersConjecture.IsMinkowskiRatio K p r"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsAffineDiameter",
+          "GrunbaumAffineDiametersConjecture.E"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.isAffineDiameter_iff_unit_normal",
+        "statement": "∀ {d : ℕ} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d}, GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b ↔ a ∈ K ∧ b ∈ K ∧ ∃ (u : GrunbaumAffineDiametersConjecture.E d), ‖u‖ = 1 ∧ inner ℝ u b < inner ℝ u a ∧ ∀ x ∈ K, inner ℝ u b ≤ inner ℝ u x ∧ inner ℝ u x ≤ inner ℝ u a"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.IsAffineDiameter.ne",
+        "statement": "∀ {d : ℕ} {K : Set (GrunbaumAffineDiametersConjecture.E d)} {a b : GrunbaumAffineDiametersConjecture.E d}, GrunbaumAffineDiametersConjecture.IsAffineDiameter K a b → a ≠ b"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter",
+          "GrunbaumAffineDiametersConjecture.E"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.not_isMinkowskiCenter_empty",
+        "statement": "∀ {d : ℕ}, ¬GrunbaumAffineDiametersConjecture.IsMinkowskiCenter ∅ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.IsConvexBody",
+          "GrunbaumAffineDiametersConjecture.IsMinkowskiCenter"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.theoremB_local_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 3 ≤ d) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K) (p : GrunbaumAffineDiametersConjecture.E d) (_ : GrunbaumAffineDiametersConjecture.IsMinkowskiCenter K p) (U : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : IsOpen U) (_ : p ∈ U), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GrunbaumAffineDiametersConjecture.E",
+          "GrunbaumAffineDiametersConjecture.IsConvexBody"
+        ],
+        "name": "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter_nonvacuous",
+        "statement": "∃ (d : ℕ) (K : Set (GrunbaumAffineDiametersConjecture.E d)) (_ : GrunbaumAffineDiametersConjecture.IsConvexBody K), True"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "GrunbaumAffineDiametersConjecture.conjecture2_conclusion_closedBall",
+        "GrunbaumAffineDiametersConjecture.conjecture_three_holds",
+        "GrunbaumAffineDiametersConjecture.isAffineDiameter_closedBall",
+        "GrunbaumAffineDiametersConjecture.isAffineDiameter_comm",
+        "GrunbaumAffineDiametersConjecture.isAffineDiameter_iff_unit_normal",
+        "GrunbaumAffineDiametersConjecture.isConvexBody_closedBall",
+        "GrunbaumAffineDiametersConjecture.isMinkowskiCenter_closedBall",
+        "GrunbaumAffineDiametersConjecture.isMinkowskiRatio_closedBall_zero",
+        "GrunbaumAffineDiametersConjecture.segment_mem_diametersThrough_zero"
+      ],
+      "negative": [
+        "GrunbaumAffineDiametersConjecture.not_conjecture_zero",
+        "GrunbaumAffineDiametersConjecture.not_isAffineDiameter_self",
+        "GrunbaumAffineDiametersConjecture.not_isConvexBody_empty",
+        "GrunbaumAffineDiametersConjecture.not_isMinkowskiCenter_empty",
+        "GrunbaumAffineDiametersConjecture.not_isMinkowskiRatio_lt_one",
+        "GrunbaumAffineDiametersConjecture.not_mem_affineDiameters_empty"
+      ]
+    }
   }
 }

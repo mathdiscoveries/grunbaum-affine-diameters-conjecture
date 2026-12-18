@@ -8,8 +8,11 @@ module
 public import GrunbaumAffineDiametersConjecture
 
 /-!
-# Palomar Solution: Grunbaum's affine diameters conjecture: every convex body in R^d has a point on at least d+1 affine diameters
+# Palomar Solution: Four Affine Diameters at a Minkowski Center and Five Near It
 
-Re-exports the proved theorems of `GrunbaumAffineDiametersConjecture` matching `Challenge.lean`.
-Generated and checked by AI systems.
+Re-exports the six proved theorems of `GrunbaumAffineDiametersConjecture` matching `Challenge.lean`
+(Minkowski center existence, Theorem A giving at least 4 affine diameters at every Minkowski center
+for `d ≥ 3` and settling `d = 3`, and Theorem B giving at least 5 near every Minkowski center for
+`d ≥ 3` and settling `d = 4`; the general `d + 1` conjecture for `d ≥ 5` remains open).
+Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 -/

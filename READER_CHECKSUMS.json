@@ -20,10 +20,10 @@
     },
     {
       "path": "GrunbaumAffineDiametersConjecture/receipt.json",
-      "source_sha256": "ae7ad92531b792f6d7ccc049a8dc636fbcfcdf66a7b1a5da4504e4c79d0e7e23",
-      "source_lines": 2113,
-      "reader_sha256": "a250c986c9547a3bb3b14939b3bf061d2926b002ed7ed3189758a0aa5bfdfbca",
-      "reader_lines": 1950,
+      "source_sha256": "d73b73bc5bd13c6691cfe9b25cb72194e34172bf738a2d646ff15e33b1cbcace",
+      "source_lines": 2125,
+      "reader_sha256": "530291d1d40e1f121a2da5f52c1b5653d62352a98d938f8095e50e7621416210",
+      "reader_lines": 1951,
       "summary": "standalone reader metadata export"
     },
     {
@@ -33,6 +33,23 @@
       "reader_sha256": "357a45ec628445e35a6954e854d9e3a8fe5555cea068e3234808f0ef443a9b8c",
       "reader_lines": 50,
       "summary": "reader checksum note added"
+    },
+    {
+      "path": "Solution.lean",
+      "source_sha256": "21288e904cd5e0cdae44b28b7ffe563997cb3bd49f277b4a415466cac8e358cb",
+      "source_lines": 18,
+      "reader_sha256": "21288e904cd5e0cdae44b28b7ffe563997cb3bd49f277b4a415466cac8e358cb",
+      "reader_lines": 18,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "2c393497bc108cfb6513b631b08d2bedc49f7bdc3d096663d3909a9d57da6844",
+      "dossier_code_sha256": "8b26686d4a5ed4a5ac66fb70989b4464ef8e9e455d398c2ddc722cd8f56c11fb",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
     },
     {
       "path": "formalization.yaml",
