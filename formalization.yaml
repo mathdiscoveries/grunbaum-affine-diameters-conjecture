@@ -18,12 +18,12 @@ sources:
   - title: "Four Affine Diameters at a Minkowski Center and Five Near It"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/grunbaum-affine-diameters-conjecture"
+    id: "https://doi.org/10.5281/zenodo.25363433"
     type: paper
-    location: "https://mathdiscoveries.org/results/grunbaum-affine-diameters-conjecture"
+    location: "https://doi.org/10.5281/zenodo.25363433"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research finding. All 6 compared theorems (6 of 6 claims, zero external barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion research finding. All 6 compared theorems (6 of 6 claims, zero external barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/grunbaum-affine-diameters-conjecture."
   - title: "Geometric coincidence results from multiplicity of continuous maps"
     authors:
       - "Roman N. Karasev"
