@@ -1,93 +1,118 @@
 {
   "schema_version": 2,
+  "discipline": "pure-math",
+  "target": "GrunbaumAffineDiametersConjecture",
+  "spec_module": "Challenge",
   "sources_sha256": "f301d7be1b199697ce0c1ac84eec51d48d1bd2a3dd5c2778be98c00b2c64fce8",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": "Six compared statements C1–C6. The core results are theoremA (four at every Minkowski center) and theoremB_local (five in every open neighborhood), both for d ≥ 3. Supporting results are exists_minkowskiCenter, grunbaumConjecture3, theoremB and grunbaumConjecture4. The general d + 1 conjecture for d ≥ 5 remains open. Reviewed nine public definitions, five footgun signoffs, six required non-vacuity witnesses and 16 affirmative/negative definition checks in Sanity.lean, including IsAffineDiameter.ne. Zero external hypotheses.",
+  "external_hypotheses": [],
+  "open_problems": [],
   "claims": [
     {
       "claim_id": "C1",
-      "is_main": true,
+      "id": "C1",
       "informal_statement": "C1: Every compact convex body K in R^d with nonempty interior has a Minkowski center p in K.",
       "lean_theorem": "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter",
       "lean_statement_sha256": "bb2c648d90f74b8695a2c6c29a6af3ad6696c8ec3fc64405920a242ad213d909",
       "fidelity": "exact",
       "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
       "nonvacuous_witness": "GrunbaumAffineDiametersConjecture.exists_minkowskiCenter_nonvacuous"
     },
     {
       "claim_id": "C2",
-      "is_main": true,
+      "id": "C2",
       "informal_statement": "C2 (Theorem A): For every integer d >= 3, every compact convex body K in R^d with nonempty interior, and every Minkowski center p of K, p lies in int K and on at least 4 distinct affine diameters.",
       "lean_theorem": "GrunbaumAffineDiametersConjecture.theoremA",
       "lean_statement_sha256": "cc972b693ff121c42527faa81e2013fbc0413b9514cda9d58a64c3042d901a4b",
       "fidelity": "exact",
       "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
       "nonvacuous_witness": "GrunbaumAffineDiametersConjecture.theoremA_nonvacuous"
     },
     {
       "claim_id": "C3",
-      "is_main": true,
+      "id": "C3",
       "informal_statement": "C3: Grunbaum's interior-point affine diameters conjecture holds for d = 3 (every compact convex body K in R^3 has an interior point on at least 4 distinct affine diameters).",
       "lean_theorem": "GrunbaumAffineDiametersConjecture.grunbaumConjecture3",
       "lean_statement_sha256": "ae8582f5ccb811b2f044761fdb40754e65210f80b0de8b61fdb507b2f480cdcc",
       "fidelity": "exact",
       "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
       "nonvacuous_witness": "GrunbaumAffineDiametersConjecture.grunbaumConjecture3_nonvacuous"
     },
     {
       "claim_id": "C4",
-      "is_main": true,
+      "id": "C4",
       "informal_statement": "C4 (Theorem B, local): For every integer d >= 3, every compact convex body K in R^d with nonempty interior, every Minkowski center p of K, and every open neighborhood U of p, there exists q in U intersect int K on at least 5 distinct affine diameters.",
       "lean_theorem": "GrunbaumAffineDiametersConjecture.theoremB_local",
       "lean_statement_sha256": "2a3e97baa73d691a91b045af73125afd49199054420b77781086c72adae4180f",
       "fidelity": "exact",
       "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
       "nonvacuous_witness": "GrunbaumAffineDiametersConjecture.theoremB_local_nonvacuous"
     },
     {
       "claim_id": "C5",
-      "is_main": true,
+      "id": "C5",
       "informal_statement": "C5 (Theorem B): For every integer d >= 3 and every compact convex body K in R^d with nonempty interior, there exists q in int K on at least 5 distinct affine diameters.",
       "lean_theorem": "GrunbaumAffineDiametersConjecture.theoremB",
       "lean_statement_sha256": "1823bba4250cbdf99c6661aea650652c717e55f5c599d4e4130994a6082a0aa6",
       "fidelity": "exact",
       "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
       "nonvacuous_witness": "GrunbaumAffineDiametersConjecture.theoremB_nonvacuous"
     },
     {
       "claim_id": "C6",
-      "is_main": true,
+      "id": "C6",
       "informal_statement": "C6: Grunbaum's interior-point affine diameters conjecture holds for d = 4 (every compact convex body K in R^4 has an interior point on at least 5 distinct affine diameters).",
       "lean_theorem": "GrunbaumAffineDiametersConjecture.grunbaumConjecture4",
       "lean_statement_sha256": "a7bcdaa8cf7250e574b6bc9eeb07ca0425e10a106d7b4163928829ff043d3915",
       "fidelity": "exact",
       "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
       "nonvacuous_witness": "GrunbaumAffineDiametersConjecture.grunbaumConjecture4_nonvacuous"
     }
   ],
   "footgun_signoffs": [
     {
-      "kind": "junk_value_api",
       "declaration": "GrunbaumAffineDiametersConjecture.Conjecture",
-      "justification": "The natural d + 1 casts to ℕ∞. Set.encard counts distinct closed segment sets through p, with ⊤ for infinite families, exactly as allowed by N(p)."
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "The positive natural d + 1 embeds in ℕ∞. Set.encard counts distinct segment sets containing the same interior p, giving their finite size or ⊤ for an infinite family. The empty family gives zero and fails even at d = 0. The aliases at 3 and 4 inherit thresholds 4 and 5."
     },
     {
-      "kind": "nat_truncating_sub",
       "declaration": "GrunbaumAffineDiametersConjecture.IsMinkowskiRatio",
-      "justification": "Static false positive. Both x - p and y - p are differences in E d. Negation acts on the real r. No subtraction involves the natural dimension."
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The terms x, y and p inhabit E d, a real vector space. Both x − p and y − p use additive group subtraction. The scalar r is real with r ≥ 1, so −r is a negative real acting by scalar multiplication. The natural dimension only indexes coordinates. No subtraction truncates."
     },
     {
-      "kind": "junk_value_api",
       "declaration": "GrunbaumAffineDiametersConjecture.theoremA",
-      "justification": "The lower bound 4 in ℕ∞ applies to segments containing the specified center. Infinitely many qualify. The ratio-one branch of theoremA_impl explicitly handles ⊤."
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "At the given center p, the conjunction requires interior membership and a lower bound of 4 cast into ℕ∞. Set.encard counts the segments containing p once each, regardless of endpoint order. Zero through three segments fail and infinitely many give ⊤, as required for every d ≥ 3."
     },
     {
-      "kind": "junk_value_api",
       "declaration": "GrunbaumAffineDiametersConjecture.theoremB",
-      "justification": "The comparison 5 ≤ encard uses ℕ∞ on the family through the interior witness q. Infinite families satisfy this finite bound without any conversion to ℕ."
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "For d ≥ 3 the existential selects a single interior q before counting. Set.encard of the segments through that q is their finite number or ⊤. The cast of 5 to ℕ∞ rules out all sizes below five and admits infinity. Segments through different points cannot be pooled."
     },
     {
-      "kind": "junk_value_api",
       "declaration": "GrunbaumAffineDiametersConjecture.theoremB_local",
-      "justification": "Membership in U ∩ interior K restricts q. Set.encard still counts all diameter segments of K through q in ℕ∞. The proof excludes ⊤ only under the contrary assumption of fewer than five."
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "For each open U containing the center, q must lie in U ∩ interior K. Set.encard counts distinct diameter segments of K containing that q. Its comparison with finite 5 in ℕ∞ fails on an empty or smaller family and holds at ⊤. Only the point is required to lie in U, with no restriction on the endpoints beyond the diameter condition."
     }
   ]
 }

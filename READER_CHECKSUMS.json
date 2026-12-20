@@ -1,6 +1,6 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
   "files": [
     {
       "path": "CITATION.cff",
@@ -12,16 +12,16 @@
     },
     {
       "path": "GrunbaumAffineDiametersConjecture/fidelity.json",
-      "source_sha256": "809943c47956bb73ac7a4e81f8a6ed0e55d08b95ebb7a89ec3ee531bfe6e0b0a",
-      "source_lines": 114,
-      "reader_sha256": "fd8fdf116c7c756be7d38b1156a029c9017ad167930410258a4053a304749bb2",
-      "reader_lines": 93,
+      "source_sha256": "b3cee7b5e59feff45fb8e372a50d69942572b744729712b72f6914339289bfdc",
+      "source_lines": 152,
+      "reader_sha256": "ad65a6e7897f7c6791246436e6647bfad332bc675ec1dc946db151ca27ddc2e1",
+      "reader_lines": 118,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "GrunbaumAffineDiametersConjecture/receipt.json",
-      "source_sha256": "d73b73bc5bd13c6691cfe9b25cb72194e34172bf738a2d646ff15e33b1cbcace",
-      "source_lines": 2125,
+      "source_sha256": "37d0567edad3a1f930770ac1b962c37cf662254c4b5924cdfb6131fd8cd7e33c",
+      "source_lines": 2127,
       "reader_sha256": "530291d1d40e1f121a2da5f52c1b5653d62352a98d938f8095e50e7621416210",
       "reader_lines": 1951,
       "summary": "standalone reader metadata export"
