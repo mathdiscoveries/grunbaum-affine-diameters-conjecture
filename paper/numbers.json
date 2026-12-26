@@ -1,0 +1,545 @@
+{
+  "checks": [
+    {
+      "detail": "vertex 0 reflected onto opposite facet at r=2",
+      "name": "simplex_d2_ray_0",
+      "ok": true
+    },
+    {
+      "detail": "vertex 1 reflected onto opposite facet at r=2",
+      "name": "simplex_d2_ray_1",
+      "ok": true
+    },
+    {
+      "detail": "vertex 2 reflected onto opposite facet at r=2",
+      "name": "simplex_d2_ray_2",
+      "ok": true
+    },
+    {
+      "detail": "max_rays=3",
+      "name": "simplex_d2_max_rays",
+      "ok": true
+    },
+    {
+      "detail": "N(p)=3",
+      "name": "simplex_d2_diameters",
+      "ok": true
+    },
+    {
+      "detail": "vertex 0 reflected onto opposite facet at r=3",
+      "name": "simplex_d3_ray_0",
+      "ok": true
+    },
+    {
+      "detail": "vertex 1 reflected onto opposite facet at r=3",
+      "name": "simplex_d3_ray_1",
+      "ok": true
+    },
+    {
+      "detail": "vertex 2 reflected onto opposite facet at r=3",
+      "name": "simplex_d3_ray_2",
+      "ok": true
+    },
+    {
+      "detail": "vertex 3 reflected onto opposite facet at r=3",
+      "name": "simplex_d3_ray_3",
+      "ok": true
+    },
+    {
+      "detail": "max_rays=4",
+      "name": "simplex_d3_max_rays",
+      "ok": true
+    },
+    {
+      "detail": "N(p)=7",
+      "name": "simplex_d3_diameters",
+      "ok": true
+    },
+    {
+      "detail": "vertex 0 reflected onto opposite facet at r=4",
+      "name": "simplex_d4_ray_0",
+      "ok": true
+    },
+    {
+      "detail": "vertex 1 reflected onto opposite facet at r=4",
+      "name": "simplex_d4_ray_1",
+      "ok": true
+    },
+    {
+      "detail": "vertex 2 reflected onto opposite facet at r=4",
+      "name": "simplex_d4_ray_2",
+      "ok": true
+    },
+    {
+      "detail": "vertex 3 reflected onto opposite facet at r=4",
+      "name": "simplex_d4_ray_3",
+      "ok": true
+    },
+    {
+      "detail": "vertex 4 reflected onto opposite facet at r=4",
+      "name": "simplex_d4_ray_4",
+      "ok": true
+    },
+    {
+      "detail": "max_rays=5",
+      "name": "simplex_d4_max_rays",
+      "ok": true
+    },
+    {
+      "detail": "N(p)=15",
+      "name": "simplex_d4_diameters",
+      "ok": true
+    },
+    {
+      "detail": "vertex 0 reflected onto opposite facet at r=5",
+      "name": "simplex_d5_ray_0",
+      "ok": true
+    },
+    {
+      "detail": "vertex 1 reflected onto opposite facet at r=5",
+      "name": "simplex_d5_ray_1",
+      "ok": true
+    },
+    {
+      "detail": "vertex 2 reflected onto opposite facet at r=5",
+      "name": "simplex_d5_ray_2",
+      "ok": true
+    },
+    {
+      "detail": "vertex 3 reflected onto opposite facet at r=5",
+      "name": "simplex_d5_ray_3",
+      "ok": true
+    },
+    {
+      "detail": "vertex 4 reflected onto opposite facet at r=5",
+      "name": "simplex_d5_ray_4",
+      "ok": true
+    },
+    {
+      "detail": "vertex 5 reflected onto opposite facet at r=5",
+      "name": "simplex_d5_ray_5",
+      "ok": true
+    },
+    {
+      "detail": "max_rays=6",
+      "name": "simplex_d5_max_rays",
+      "ok": true
+    },
+    {
+      "detail": "N(p)=31",
+      "name": "simplex_d5_diameters",
+      "ok": true
+    },
+    {
+      "detail": "vf=6, ee=6, total=12",
+      "name": "bipyramid_pair_partition",
+      "ok": true
+    },
+    {
+      "detail": "vertex 0 reflected at r=2 lies in P",
+      "name": "bipyramid_minkowski_v0",
+      "ok": true
+    },
+    {
+      "detail": "vertex 1 reflected at r=2 lies in P",
+      "name": "bipyramid_minkowski_v1",
+      "ok": true
+    },
+    {
+      "detail": "vertex 2 reflected at r=2 lies in P",
+      "name": "bipyramid_minkowski_v2",
+      "ok": true
+    },
+    {
+      "detail": "vertex 3 reflected at r=2 lies in P",
+      "name": "bipyramid_minkowski_v3",
+      "ok": true
+    },
+    {
+      "detail": "vertex 4 reflected at r=2 lies in P",
+      "name": "bipyramid_minkowski_v4",
+      "ok": true
+    },
+    {
+      "detail": "tight_verts=3",
+      "name": "bipyramid_three_maximizers",
+      "ok": true
+    },
+    {
+      "detail": "h(n)=4 <= 2*h(-n)=16",
+      "name": "bipyramid_support_facet_0",
+      "ok": true
+    },
+    {
+      "detail": "h(n)=4 <= 2*h(-n)=16",
+      "name": "bipyramid_support_facet_1",
+      "ok": true
+    },
+    {
+      "detail": "h(n)=4 <= 2*h(-n)=16",
+      "name": "bipyramid_support_facet_2",
+      "ok": true
+    },
+    {
+      "detail": "h(n)=4 <= 2*h(-n)=16",
+      "name": "bipyramid_support_facet_3",
+      "ok": true
+    },
+    {
+      "detail": "h(n)=4 <= 2*h(-n)=16",
+      "name": "bipyramid_support_facet_4",
+      "ok": true
+    },
+    {
+      "detail": "h(n)=4 <= 2*h(-n)=16",
+      "name": "bipyramid_support_facet_5",
+      "ok": true
+    },
+    {
+      "detail": "N_a(P)=5",
+      "name": "bipyramid_bhs_mean_exact",
+      "ok": true
+    },
+    {
+      "detail": "Minkowski center",
+      "name": "bipyramid_named_interior_0",
+      "ok": true
+    },
+    {
+      "detail": "Symmetry axis",
+      "name": "bipyramid_named_interior_1",
+      "ok": true
+    },
+    {
+      "detail": "Off-axis ($-x$)",
+      "name": "bipyramid_named_interior_2",
+      "ok": true
+    },
+    {
+      "detail": "Off-axis ($+x$)",
+      "name": "bipyramid_named_interior_3",
+      "ok": true
+    },
+    {
+      "detail": "Off-axis ($+y$)",
+      "name": "bipyramid_named_interior_4",
+      "ok": true
+    },
+    {
+      "detail": "Generic interior",
+      "name": "bipyramid_named_interior_5",
+      "ok": true
+    },
+    {
+      "detail": "z=-2/5, N=4",
+      "name": "bipyramid_axial_0",
+      "ok": true
+    },
+    {
+      "detail": "z=-1/10, N=4",
+      "name": "bipyramid_axial_1",
+      "ok": true
+    },
+    {
+      "detail": "z=0, N=4",
+      "name": "bipyramid_axial_2",
+      "ok": true
+    },
+    {
+      "detail": "z=1/10, N=4",
+      "name": "bipyramid_axial_3",
+      "ok": true
+    },
+    {
+      "detail": "z=2/5, N=4",
+      "name": "bipyramid_axial_4",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(-1, 20), Fraction(-1, 20), Fraction(-1, 20)), N=5",
+      "name": "bipyramid_off_axis_0",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(-1, 20), Fraction(-1, 20), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_1",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(-1, 20), Fraction(-1, 20), Fraction(1, 20)), N=5",
+      "name": "bipyramid_off_axis_2",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(-1, 20), Fraction(0, 1), Fraction(-1, 20)), N=5",
+      "name": "bipyramid_off_axis_3",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(-1, 20), Fraction(0, 1), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_4",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(-1, 20), Fraction(0, 1), Fraction(1, 20)), N=5",
+      "name": "bipyramid_off_axis_5",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(-1, 20), Fraction(1, 20), Fraction(-1, 20)), N=5",
+      "name": "bipyramid_off_axis_6",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(-1, 20), Fraction(1, 20), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_7",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(-1, 20), Fraction(1, 20), Fraction(1, 20)), N=5",
+      "name": "bipyramid_off_axis_8",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(0, 1), Fraction(-1, 20), Fraction(-1, 20)), N=5",
+      "name": "bipyramid_off_axis_9",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(0, 1), Fraction(-1, 20), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_10",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(0, 1), Fraction(-1, 20), Fraction(1, 20)), N=5",
+      "name": "bipyramid_off_axis_11",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(0, 1), Fraction(1, 20), Fraction(-1, 20)), N=5",
+      "name": "bipyramid_off_axis_12",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(0, 1), Fraction(1, 20), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_13",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(0, 1), Fraction(1, 20), Fraction(1, 20)), N=5",
+      "name": "bipyramid_off_axis_14",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(1, 20), Fraction(-1, 20), Fraction(-1, 20)), N=5",
+      "name": "bipyramid_off_axis_15",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(1, 20), Fraction(-1, 20), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_16",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(1, 20), Fraction(-1, 20), Fraction(1, 20)), N=5",
+      "name": "bipyramid_off_axis_17",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(1, 20), Fraction(0, 1), Fraction(-1, 20)), N=5",
+      "name": "bipyramid_off_axis_18",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(1, 20), Fraction(0, 1), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_19",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(1, 20), Fraction(0, 1), Fraction(1, 20)), N=5",
+      "name": "bipyramid_off_axis_20",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(1, 20), Fraction(1, 20), Fraction(-1, 20)), N=5",
+      "name": "bipyramid_off_axis_21",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(1, 20), Fraction(1, 20), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_22",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(1, 20), Fraction(1, 20), Fraction(1, 20)), N=5",
+      "name": "bipyramid_off_axis_23",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(-1, 10), Fraction(0, 1), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_24",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(1, 10), Fraction(0, 1), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_25",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(0, 1), Fraction(1, 10), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_26",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(0, 1), Fraction(-1, 10), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_27",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(1, 10), Fraction(1, 20), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_28",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(1, 10), Fraction(-1, 20), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_29",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(-1, 10), Fraction(1, 20), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_30",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(-1, 10), Fraction(-1, 20), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_31",
+      "ok": true
+    },
+    {
+      "detail": "q=(Fraction(-1, 4), Fraction(0, 1), Fraction(0, 1)), N=5",
+      "name": "bipyramid_off_axis_32",
+      "ok": true
+    },
+    {
+      "detail": "center=4, nearby=5",
+      "name": "box1_witness_replay",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "bipyramidRows": "Minkowski center & $(0, 0, 0)$ & $3$ & $1$ & $4$ \\\\\nSymmetry axis & $(0, 0, 1/10)$ & $3$ & $1$ & $4$ \\\\\nOff-axis ($-x$) & $(-1/10, 0, 0)$ & $3$ & $2$ & $5$ \\\\\nOff-axis ($+x$) & $(1/10, 0, 0)$ & $3$ & $2$ & $5$ \\\\\nOff-axis ($+y$) & $(0, 1/10, 0)$ & $3$ & $2$ & $5$ \\\\\nGeneric interior & $(-1/10, 1/20, 1/30)$ & $3$ & $2$ & $5$ \\\\",
+    "simplexRows": "$2$ & $2$ & $3$ & $3$ & $3$ \\\\\n$3$ & $3$ & $4$ & $7$ & $4$ \\\\\n$4$ & $4$ & $5$ & $15$ & $5$ \\\\\n$5$ & $5$ & $6$ & $31$ & $6$ \\\\"
+  },
+  "values": {
+    "bipyramidAntipodalPairs": {
+      "auxiliary": false,
+      "key": "bipyramidAntipodalPairs",
+      "note": "antipodal face pairs of P",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "bipyramidAxialVerified": {
+      "auxiliary": false,
+      "key": "bipyramidAxialVerified",
+      "note": "axial probes verified at N = 4",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "bipyramidDiffFacets": {
+      "auxiliary": false,
+      "key": "bipyramidDiffFacets",
+      "note": "facets of difference body D = P - P",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "bipyramidEdgeEdgePairs": {
+      "auxiliary": false,
+      "key": "bipyramidEdgeEdgePairs",
+      "note": "opposite slant-edge antipodal pairs of P",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "bipyramidFacets": {
+      "auxiliary": false,
+      "key": "bipyramidFacets",
+      "note": "facets of triangular bipyramid P",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "bipyramidMeanN": {
+      "auxiliary": false,
+      "key": "bipyramidMeanN",
+      "note": "exact Barany-Hug-Schneider mean N_a(P)",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "bipyramidOffAxisVerified": {
+      "auxiliary": false,
+      "key": "bipyramidOffAxisVerified",
+      "note": "off-axis interior probes verified at N = 5",
+      "ratio": null,
+      "raw": "33",
+      "tex": "33",
+      "word": "thirty-three"
+    },
+    "bipyramidVertexFacetPairs": {
+      "auxiliary": false,
+      "key": "bipyramidVertexFacetPairs",
+      "note": "vertex-facet antipodal pairs of P",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "simplexFiveDiameters": {
+      "auxiliary": false,
+      "key": "simplexFiveDiameters",
+      "note": "exact N(p) = 2^5 - 1 = 31 for 5-simplex",
+      "ratio": null,
+      "raw": "31",
+      "tex": "31",
+      "word": "thirty-one"
+    },
+    "simplexFourDiameters": {
+      "auxiliary": false,
+      "key": "simplexFourDiameters",
+      "note": "exact N(p) = 2^4 - 1 = 15 for 4-simplex",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "simplexThreeDiameters": {
+      "auxiliary": false,
+      "key": "simplexThreeDiameters",
+      "note": "exact N(p) = 2^3 - 1 = 7 for 3-simplex",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "totalChecks": {
+      "auxiliary": false,
+      "key": "totalChecks",
+      "note": "total exact rational checks passed in compute.py",
+      "ratio": null,
+      "raw": "85",
+      "tex": "85",
+      "word": "eighty-five"
+    }
+  }
+}
