@@ -59,7 +59,7 @@ sources:
     location: "https://doi.org/10.1023/B:JOTH.0000008767.34024.40"
     relationship: background
     note: "Journal of Mathematical Sciences 119 (2004), 257-259 (transl. from Zap. Nauchn. Sem. POMI 280 (2001), 234-238, https://www.mathnet.ru/eng/znsl1482), Theorem 1.1(1); C^2 positively curved parity variant."
-  - title: "On affine diameters and chords of convex compacta"
+  - title: "Affine diameters and chords of convex compacta"
     authors:
       - "V. V. Makeev"
     id: "doi:10.1007/s10958-005-0413-7"
