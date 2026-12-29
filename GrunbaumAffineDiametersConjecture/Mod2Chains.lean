@@ -27,7 +27,8 @@ Implements ordered singular chains with `ZMod 2` coefficients directly from `Fin
     reduced homology, and vanishing of reduced homology on contractible nonempty spaces.
   - Affine barycentric subdivision `affSubdiv` and coning homotopy `affHomotopy`, diameter
     contraction factor `k / (k + 1)`, Lebesgue number lemma on `Simplex n`, and the
-    small-chains isomorphism (`smallInclusion_bijective`) for pairs `(Y, A)`.
+    small-chains isomorphism (`smallInclMap_bijective`) for pairs `(Y, A)` and any open
+    cover of `Y`.
 
 Attribution: Generated and checked by AI systems.
 -/
@@ -1819,7 +1820,7 @@ theorem evalAff_faceMap {k m : ℕ} {Y : Type*} [TopologicalSpace Y] (σ : SingS
     rw [Finset.sum_comm]
     refine Finset.sum_congr rfl fun j _ => Finset.sum_congr rfl fun s _ => by ring
 
-/-- Affine map commutes with `affSubdiv` and `affHomotopy` on vertex maps. -/
+/-- Applying any map `f : Simplex m → Simplex m'` to the vertices commutes with `affBdry`. -/
 private theorem lmap_face_affBdry {k m m' : ℕ} (f : Simplex m → Simplex m')
     (c : AffChain (k + 1) m) :
     Finsupp.lmapDomain (ZMod 2) (ZMod 2) (fun v j => f (v j)) (affBdry c) =

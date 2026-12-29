@@ -12,9 +12,12 @@ public import Mathlib.Topology.Homeomorph.Lemmas
 
 * `LineSpace d`: space of unoriented lines through `0` in `ℝ^d`, realized as the compact
   metric subspace of rank-one orthogonal projections `π_ℓ = u uᵀ ∈ E d →L[ℝ] E d`.
-* **Lemma B1 (`four_persistent_directions`):** under `N(q) ≤ 4` on `ball 0 rU`, there are
-  exactly four roots at `0` and they persist uniquely in any disjoint open neighborhoods
-  on a closed ball `closedBall 0 δ`.
+* **Lemma B1 (`four_persistent_directions`):** let `d ≥ 3`, let `0` be a Minkowski center of
+  the convex body `K`, and let `N(q) ≤ 4` for all `q` in a ball `ball 0 rU ⊆ interior K` with
+  `rU > 0`. This bound is called (1) below, and the setup stays in force for B3–B5. Then there
+  are exactly four roots at `0`, and for any pairwise disjoint open neighborhoods of them there
+  is `δ > 0` such that each `q ∈ closedBall 0 δ` has exactly one root in each neighborhood and
+  no others.
 * **Lemma B2 (`midpointSet`, `continuum_alternative`):** affine-diameter midpoint
   correspondence `D(ℓ)`, its compactness, convexity, closed graph, eq. (2), and the
   continuum alternative.
@@ -22,9 +25,11 @@ public import Mathlib.Topology.Homeomorph.Lemmas
   four roots on which `D(ℓ) = {a(ℓ)}` is single-valued and continuous.
 * **Lemma B4 (`exists_perp_field`):** continuous perpendicular field `s : LineSpace d → E d`
   whose zero set is precisely the four roots and which agrees with `Q_ℓ a(ℓ)` near them.
-* **Lemma B5 (`DiskBundle`, `bundlePhi`, `exists_interior_chart`, `bundlePhi_local_homeos`):**
-  tautological unit disk bundle `T`, explicit interior Euclidean charts, boundary
-  homeomorphism `∂T ≃ₜ S^{d-1}`, exact four zeros, and local homeomorphisms onto `B_ε(0)`.
+* **Lemma B5 (`DiskBundle`, `bundlePhi`, `exists_interior_chart`,
+  `bundlePhi_zeros_and_local_homeos`):** tautological unit disk bundle `T`, explicit interior
+  Euclidean charts, boundary homeomorphism `∂T ≃ₜ S^{d-1}`, and, under the hypotheses of B1, a
+  continuous `s : LineSpace d → E d` for which `bundlePhi s` has exactly four zeros and maps
+  pairwise disjoint open neighborhoods of them homeomorphically onto `ball 0 ε` for some `ε > 0`.
 
 Attribution: Generated and checked by AI systems.
 -/
@@ -298,7 +303,8 @@ theorem isRoot_closed {K : Set (E d)} (hK : IsConvexBody K) :
   simp only [G, mem_preimage, mem_Ioi] at hpos
   linarith [hdir.2]
 
-/-- Exact bijection between `{ℓ : LineSpace d | IsRoot K q ℓ}` and `{S ∈ affineDiameters K | q ∈ S}`. -/
+/-- For a convex body `K` and `q ∈ interior K`, the sets `{ℓ : LineSpace d | IsRoot K q ℓ}` and
+`{S ∈ affineDiameters K | q ∈ S}` have the same `encard`. -/
 theorem encard_isRoot_eq {K : Set (E d)} (hK : IsConvexBody K) {q : E d} (hq : q ∈ interior K) :
     {ℓ : LineSpace d | IsRoot K q ℓ}.encard = {S ∈ affineDiameters K | q ∈ S}.encard := by
   let f : LineSpace d → Set (E d) := fun ℓ => diamSeg K q ℓ.2.choose
@@ -2429,10 +2435,10 @@ noncomputable def bundlePhi_boundary_homeo (s : LineSpace d → E d) :
     refine Continuous.subtype_mk (Continuous.subtype_mk ?_ _) _
     exact continuousOn_lineOf.prodMk continuous_subtype_val
 
-/-- **Lemma B5 (Zeros and local homeomorphisms of `bundlePhi s`):** Under (1), `bundlePhi s`
-vanishes at precisely the four interior points `x_i = (roots i, 0)`, and there exist `ε > 0`
-and pairwise disjoint open neighborhoods `O i ∋ x_i` such that `bundlePhi s` maps each `O i`
-homeomorphically onto `ball 0 ε`. -/
+/-- **Lemma B5 (Zeros and local homeomorphisms of `bundlePhi s`):** Under the hypotheses of
+Lemma B1 there is a continuous `s` such that `bundlePhi s` vanishes at precisely four distinct
+points `x i`, and there exist `ε > 0` and pairwise disjoint open neighborhoods `O i ∋ x i` such
+that `bundlePhi s` maps each `O i` homeomorphically onto `ball 0 ε`. -/
 theorem bundlePhi_zeros_and_local_homeos {d : ℕ} (hd : 3 ≤ d) {K : Set (E d)} (hK : IsConvexBody K)
     (h0_mc : IsMinkowskiCenter K 0) {rU : ℝ} (hrU : 0 < rU)
     (hU_sub : ball (0 : E d) rU ⊆ interior K)

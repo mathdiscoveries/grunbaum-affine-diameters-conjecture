@@ -1078,7 +1078,7 @@ noncomputable def simplexRadialHomotopy {n : ℕ} (a : Simplex n) (ha : a ∈ Si
     exact ((continuous_const.sub hτ).mul hti).add
       (hτ.mul (continuous_const.add ((hM_cont.inv₀ hM_ne).mul (hti.sub continuous_const))))
 
-/-- The ordered facet chain `∑ i, faceMap i` in `SimplexBdy (n + 1)`. -/
+/-- The `i`-th facet `faceMap i`, as a singular simplex in `SimplexBdy (n + 1)`. -/
 noncomputable def facetSimpBdy {n : ℕ} (i : Fin (n + 2)) : SingSimplex n (SimplexBdy (n + 1)) :=
   ⟨fun t => ⟨faceMap i t, ⟨i, faceMap_apply_self i t⟩⟩,
     Continuous.subtype_mk (faceMap i).continuous _⟩
@@ -2061,11 +2061,8 @@ theorem relHomology_simplex_int_equiv (m : ℕ) (a : Simplex (m + 1)) (ha : a �
   change eBdy (redMap rBdy (redMap iBdy _)) = 1
   rw [← redMap_comp, hr_comp_i, redMap_id, heBdy]
 
-/-- Lemma B8 (embedded simplex local generator): if `φ : C(Simplex (m + 1), X)` is injective,
-maps `t₀ ∈ SimplexInt (m + 1)` to `a`, and its open interior `V = φ '' SimplexInt (m + 1)` is open in `X`
-with `φ` restricting to a homeomorphism `eInt : SimplexInt (m + 1) ≃ₜ V`, then
-`relMap φ` is a linear isomorphism `RelHomology (m + 1) (Simplex (m + 1)) {t ≠ t₀} ≃ₗ RelHomology (m + 1) X {x ≠ a}`,
-and in particular `RelHomology (m + 1) X {x ≠ a} ≃ₗ ZMod 2` sending `[single φ 1] ↦ 1`! -/
+/-- A homeomorphism `e : Y ≃ₜ Z` that maps `A` into `B`, with inverse mapping `B` into `A`, induces
+a linear isomorphism `RelHomology n Y A ≃ₗ[ZMod 2] RelHomology n Z B`. -/
 private noncomputable def relHomology_homeo_equiv {n : ℕ} {Y Z : Type*}
     [TopologicalSpace Y] [TopologicalSpace Z]
     {A : Set Y} {B : Set Z} (e : Y ≃ₜ Z)
@@ -2214,10 +2211,9 @@ theorem relHomology_embedded_simplex_equiv {m : ℕ} {X : Type*} [TopologicalSpa
     rw [hfactor]; rfl
   rw [hmap_eq, LinearEquiv.trans_apply, LinearEquiv.symm_apply_apply, heSimp]
 
-/-- Lemma B8 for `E n = EuclideanSpace ℝ (Fin n)` (`n = m + 1 ≥ 1`):
-`RelHomology (m + 1) (E (m + 1)) {x ≠ a} ≃ₗ[ZMod 2] ZMod 2`, and the connecting map
-`RelHomology (m + 1) (E (m + 1)) {x ≠ a} →ₗ RedHomology m {x ≠ a}` is a linear isomorphism,
-and radial retraction gives `RedHomology m (Metric.sphere (0 : E (m + 1)) 1) ≃ₗ ZMod 2`! -/
+/-- Lemma B8 for `E n = EuclideanSpace ℝ (Fin n)` (`n = m + 1 ≥ 1`): there is a linear isomorphism
+`RelHomology (m + 1) (E (m + 1)) {x ≠ a} ≃ₗ[ZMod 2] ZMod 2`. For the connecting map at `a = 0`
+and the sphere see `euclidConnectEquiv` and `sphereInclEquiv`. -/
 theorem relHomology_euclid_equiv (m : ℕ) (a : EuclideanSpace ℝ (Fin (m + 1))) :
     Nonempty (RelHomology (m + 1) (EuclideanSpace ℝ (Fin (m + 1))) {x | x ≠ a} ≃ₗ[ZMod 2] ZMod 2) := by
   -- Embed `Simplex (m + 1)` into `ℝ^{m+1}` via `t ↦ a + ∑_{j : Fin (m+1)} (t j.succ - 1/(m+2)) • e_j`!
@@ -2292,8 +2288,8 @@ theorem relHomology_euclid_equiv (m : ℕ) (a : EuclideanSpace ℝ (Fin (m + 1))
   obtain ⟨e, _⟩ := relHomology_embedded_simplex_equiv φ hφ_inj t₀ ht₀ hV_open
   exact ⟨hφ_t₀ ▸ e⟩
 
-/-- Radial deformation retraction proves `sphereIncl : S^m → ℝ^{m+1} \ {0}` induces a linear isomorphism
-on `RedHomology m`, and `connectMap : H_{m+1}(ℝ^{m+1}, ℝ^{m+1} \ {0}) → H̃_m(ℝ^{m+1} \ {0})` is a linear isomorphism! -/
+/-- The connecting map `H_{m+1}(ℝ^{m+1}, ℝ^{m+1} \ {0}) → H̃_m(ℝ^{m+1} \ {0})` is a linear
+isomorphism, since `ℝ^{m+1}` is contractible. -/
 noncomputable def euclidConnectEquiv (m : ℕ) :
     RelHomology (m + 1) (EuclideanSpace ℝ (Fin (m + 1))) {x | x ≠ 0} ≃ₗ[ZMod 2]
       RedHomology m {x : EuclideanSpace ℝ (Fin (m + 1)) | x ≠ 0} :=

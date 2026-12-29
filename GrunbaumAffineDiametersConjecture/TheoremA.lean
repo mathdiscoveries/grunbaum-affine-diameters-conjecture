@@ -682,7 +682,8 @@ theorem exists_diamDir_at_pathLevel {K : Set (E d)} (hK : IsConvexBody K)
 
 /-! ### Path-connectedness of `S^{d-1}` minus a finite set (`d ≥ 3`) -/
 
-/-- Moment curve in `span {e₀, e₁, e₂}` for `d ≥ 3`: avoids any finite union of 2-planes. -/
+/-- Moment curve `(1, t, t², 0, …)` in `span {e₀, e₁, e₂}` for `d ≥ 3`: for only finitely
+many `t` does its point at `t` lie in a given finite union of 2-planes through `0`. -/
 private noncomputable def momentCurve {d : ℕ} (_hd : 3 ≤ d) (t : ℝ) : E d :=
   WithLp.toLp 2 (fun i : Fin d =>
     if i.val = 0 then 1 else if i.val = 1 then t else if i.val = 2 then t ^ 2 else 0)
@@ -699,7 +700,7 @@ private theorem momentCurve_coord2 {d : ℕ} (hd : 3 ≤ d) (t : ℝ) :
     momentCurve hd t ⟨2, by omega⟩ = t ^ 2 := by
   simp [momentCurve]
 
-/-- Any 2-plane `span {u, x}` meets `momentCurve` in at most two values of `t`. -/
+/-- The span of any two vectors `u, x` contains `momentCurve hd t` for only finitely many `t`. -/
 private theorem finite_momentCurve_in_plane {d : ℕ} (hd : 3 ≤ d) (u x : E d) :
     {t : ℝ | ∃ α β : ℝ, momentCurve hd t = α • u + β • x}.Finite := by
   set S : Set ℝ := {t : ℝ | ∃ α β : ℝ, momentCurve hd t = α • u + β • x}

@@ -245,7 +245,7 @@ These exhaust the roots.
 
 For the three maximizing directions we use the persistence argument
 of Soltan and Nguyên, as reproduced in Soltan's survey (Result 6.3,
-p. 55). The fourth direction comes from the pass level in A4.
+pp. 55–56). The fourth direction comes from the pass level in A4.
 
 Choose disjoint small closed caps about the $u_i$, $1\le i\le3$, missing
 all three opposite caps, with projections inside the corresponding $W_i$.
@@ -634,7 +634,7 @@ Both proofs give the arguments they need. We credit the sources of the bounds an
 - V. L. Klee, *The Critical Set of a Convex Body*, Amer. J. Math. **75**
   (1953), 178–188, DOI `10.2307/2372627`. We credit Klee with the
   bound $m \ge r+1$ on the number of chords divided in the critical
-  ratio, following Soltan's survey (§5, pp. 53–54). The argument here
+  ratio, following Soltan's survey (§5, p. 54). The argument here
   derives the bound directly. We checked the Crossref record and took
   the page range from Soltan's reference [40]. The original article
   remains unread. Guo and Toth, Pacific J. Math. **292** (2018), 117–137,
@@ -660,7 +660,7 @@ Both proofs give the arguments they need. We credit the sources of the bounds an
   for the conjecture.
 - V. Soltan, [*Affine diameters of convex bodies—a survey*](https://doi.org/10.1016/j.exmath.2005.01.019),
   Expo. Math. **23** (2005), 47–63. We read §§1 and 5–6 (pp. 47–48,
-  53–57) and the references (pp. 61–63) in full. Result 6.3 (p. 55)
+  53–57) and the references (pp. 61–63) in full. Result 6.3 (pp. 55–56)
   gives the Soltan–Nguyên alternative and its proof, the source of the
   persistence argument in Lemma B1. For the original 1988 article we
   checked the [zbMATH review](https://zbmath.org/4103862)

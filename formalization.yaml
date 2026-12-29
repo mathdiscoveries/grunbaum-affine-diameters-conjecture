@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Four Affine Diameters at a Minkowski Center and Five Near It"
-  description: "Pure-kernel Lean 4.35 + Mathlib formalization proving 2 core theorems (theoremA, theoremB_local) and 4 supporting results (exists_minkowskiCenter, grunbaumConjecture3, theoremB, grunbaumConjecture4) — all 6 of 6 tracked interfaces unconditional (zero sorry in the proof library, zero native_decide, standard axioms only): every compact convex body K in R^d with nonempty interior has a Minkowski center; for every d >= 3, every Minkowski center lies in int K and on at least 4 distinct affine diameters (Theorem A, settling Grunbaum's interior-point conjecture for d = 3); and every open neighborhood of any Minkowski center contains an interior point on at least 5 distinct affine diameters (Theorem B, settling d = 4; d >= 5 remains open). No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/grunbaum-affine-diameters-conjecture"
+  description: "Pure-kernel Lean 4.35 + Mathlib formalization proving 2 core theorems (theoremA, theoremB_local) and 4 supporting results (exists_minkowskiCenter, grunbaumConjecture3, theoremB, grunbaumConjecture4) — all 6 of 6 tracked interfaces unconditional (zero sorry in the proof library, zero native_decide, standard axioms only): every compact convex body K in R^d with nonempty interior has a Minkowski center; for every d >= 3, every Minkowski center lies in int K and on at least 4 distinct affine diameters (Theorem A, settling Grunbaum's interior-point conjecture for d = 3); and for every d >= 3, every open neighborhood of any Minkowski center contains an interior point on at least 5 distinct affine diameters (Theorem B, settling d = 4; the general conjecture for d >= 5 remains open). No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/grunbaum-affine-diameters-conjecture"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -40,8 +40,8 @@ sources:
     id: "arxiv:1403.7158"
     type: paper
     location: "https://arxiv.org/abs/1403.7158"
-    relationship: background
-    note: "Introduction gives the affine diameter definition; studies average affine diameter counts for convex polytopes."
+    relationship: independently-proves
+    note: "The polytope case of Grunbaum's conjecture follows from the Introduction and Theorem 1.1 (average count of affine diameters for convex polytopes): for every d >= 2, every convex polytope with nonempty interior in R^d has an interior point on at least d + 1 affine diameters. For d = 3 and d = 4 the Lean theorems grunbaumConjecture3 and grunbaumConjecture4 prove this consequence for every convex body, polytopes included, by another argument; for d >= 4 it also contains the polytope case of theoremB. The average count of Theorem 1.1 and the polytope case of the conjecture for d >= 5 are not formalized. The Introduction also gives the affine diameter definition."
   - title: "Dual mean Minkowski measures and the Grunbaum conjecture for affine diameters"
     authors:
       - "Qi Guo"
@@ -57,8 +57,8 @@ sources:
     id: "doi:10.1023/B:JOTH.0000008767.34024.40"
     type: paper
     location: "https://doi.org/10.1023/B:JOTH.0000008767.34024.40"
-    relationship: background
-    note: "Journal of Mathematical Sciences 119 (2004), 257-259 (transl. from Zap. Nauchn. Sem. POMI 280 (2001), 234-238, https://www.mathnet.ru/eng/znsl1482), Theorem 1.1(1); C^2 positively curved parity variant."
+    relationship: adapts
+    note: "Journal of Mathematical Sciences 119 (2004), 257-259 (transl. from Zap. Nauchn. Sem. POMI 280 (2001), 234-238, https://www.mathnet.ru/eng/znsl1482). Theorem 1.1(1): for a convex body with C^2 boundary of everywhere positive Gaussian curvature, almost every point of the body lies on a finite odd number of affine diameters. The proof, written out for n = 2, uses the disk bundle of the tautological line, a boundary homeomorphism and Sard's theorem. Lemma B10 in sources/proof.md is stated under the standing assumption d >= 3. Its Lean version parity_of_isolated_local_homeos on the same disk bundle holds for d >= 2: a continuous map to R^d that takes the boundary homeomorphically onto the unit sphere and has finitely many zeros, with disjoint open neighborhoods each mapped homeomorphically onto one ball about 0, has an odd number of zeros. The Lean proves it by an argument of its own in mod 2 singular homology; Theorem 1.1(1) itself is not formalized."
   - title: "Affine diameters and chords of convex compacta"
     authors:
       - "V. V. Makeev"
@@ -81,8 +81,8 @@ sources:
     id: "doi:10.2307/2372627"
     type: paper
     location: "https://doi.org/10.2307/2372627"
-    relationship: background
-    note: "American Journal of Mathematics 75 (1953), 178. Introduces the critical set of a convex body; implication r > d - 1 => >= d + 1 affine diameters cited via Guo-Toth (2018) abstract (Crossref metadata verified, original 1953 journal text unread)."
+    relationship: adapts
+    note: "American Journal of Mathematics 75 (1953), 178. Introduces the critical set of a convex body; implication r > d - 1 => >= d + 1 affine diameters cited via Guo-Toth (2018) abstract (Crossref metadata verified). The bound m >= r + 1 on the number of chords divided in the critical ratio is used in Lemma A2 of sources/proof.md, as quoted in Soltan, Result 5.3 (the bound is in the sentence before it, p. 54); original not read. The written proof and the Lean derive the bound by an argument of their own."
   - title: "On Grunbaum's problem on affine diameters"
     authors:
       - "V. P. Soltan"
@@ -90,8 +90,8 @@ sources:
     id: "Zbl:0674.52002"
     type: paper
     location: "https://zbmath.org/4103862"
-    relationship: background
-    note: "Soobshch. Akad. Nauk Gruz. SSR 132 (1988), no. 1, 33-35 (Zbl 0674.52002). Unrestricted general-body alternative: continuum of points on >= 3 affine diameters or a point on a continuum of affine diameters (zbMATH Open record and review verified; original article unread). Its proof, read as reproduced in Soltan 2005 (Result 6.3, p. 55), is the source of the persistence of the maximizing diameters used in Lemma B1 of sources/proof.md (Step 5 of the companion paper)."
+    relationship: adapts
+    note: "Soobshch. Akad. Nauk Gruz. SSR 132 (1988), no. 1, 33-35 (Zbl 0674.52002). Unrestricted general-body alternative: continuum of points on >= 3 affine diameters or a point on a continuum of affine diameters (zbMATH Open record and review verified). Its persistence argument for the maximizing diameters is used in Lemma B1 of sources/proof.md (Step 5 of the companion paper), as quoted in Soltan, Result 6.3 (with its proof, pp. 55-56); original not read."
   - title: "A theorem on affine diameters of convex polytopes"
     authors:
       - "H. Martini"
@@ -107,21 +107,21 @@ sources:
     id: "doi:10.1016/j.exmath.2005.01.019"
     type: paper
     location: "https://doi.org/10.1016/j.exmath.2005.01.019"
-    relationship: background
-    note: "Expositiones Mathematicae 23 (2005), 47-63; Sections 1 and 5-6 and the reference list read in full text. Problem 6.2 (Grunbaum's question listed as open); Section 5 and Result 5.3 (Klee's bound m >= r + 1 and three affine diameters at a critical point, pp. 53-54); the p. 54 example of a critical point dividing exactly three chords in the critical ratio (the paper's bipyramid is its d = 3 case); Result 6.3 with proof (Soltan-Nguyen alternative and the persistence argument used in Step 5, p. 55); Problem 6.4 (p. 56)."
+    relationship: adapts
+    note: "Expositiones Mathematicae 23 (2005), 47-63; Sections 1 and 5-6 and the reference list read in full text. Problem 6.2 (Grunbaum's question listed as open); Section 5 and Result 5.3 (Klee's bound m >= r + 1, used in Lemma A2 of sources/proof.md, in the sentence before Result 5.3, p. 54; three affine diameters at a critical point, p. 54); the p. 54 example of a critical point dividing exactly three chords in the critical ratio (the paper's bipyramid is its d = 3 case); Result 6.3 with proof (Soltan-Nguyen alternative and the persistence argument used in Lemma B1 of sources/proof.md, Step 5 of the companion paper, pp. 55-56); Problem 6.4 (p. 56)."
   - title: "Ph.D. thesis (State University of Moldova, 1990, in Russian)"
     authors:
       - "M. H. Nguyen"
     id: "nguyen-1990-thesis-via-soltan-2005"
     type: other
     location: "Reported in Soltan, Expo. Math. 23 (2005), p. 56, reference [60]"
-    relationship: background
-    note: "As reported in Soltan's 2005 survey (p. 56): every convex d-polytope has a continuum of points each on at least five affine diameters. The thesis itself was not read; the paper uses the report only for d >= 3, as a comparison for polytopes."
+    relationship: independently-proves
+    note: "As reported in Soltan's 2005 survey (p. 56): every convex d-polytope has a continuum of points each on at least five affine diameters. The Lean theorem theoremB proves, by an argument that does not use the thesis, that for d >= 3 every convex body in R^d, polytopes included, has an interior point on at least five affine diameters. It gives one such point; the continuum of points is not formalized. The thesis itself was not read; the paper uses the report only for d >= 3, as a comparison for polytopes."
 
 related_formalizations: []
 
 status:
-  scope: "Lean 4.35 + Mathlib formalization proving 2 core theorems (theoremA, theoremB_local) and 4 supporting statements (exists_minkowskiCenter, grunbaumConjecture3, theoremB, grunbaumConjecture4) — all 6 of 6 tracked interfaces in comparator.json unconditional (0 external barriers; 22 Sanity.lean declarations: 6 hypothesis-satisfiability witnesses, 10 affirmative definition/result tests, and 6 negative definition tests; GrunbaumAffineDiametersConjecture/Verify.lean checks axioms on those 28 explicitly listed declarations; Solution.lean and the audited proof library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 6 intentional Palomar Comparator sorry placeholders). The general conjecture for d >= 5 remains open."
+  scope: "Lean 4.35 + Mathlib formalization proving 2 core theorems (theoremA, theoremB_local) and 4 supporting statements (exists_minkowskiCenter, grunbaumConjecture3, theoremB, grunbaumConjecture4) — all 6 of 6 tracked interfaces in comparator.json unconditional (0 external barriers; 22 Sanity.lean declarations: 6 hypothesis-satisfiability witnesses, 9 affirmative definition/result tests, 6 negative definition tests, and 1 further consequence, IsAffineDiameter.ne, counted in none of these classes; GrunbaumAffineDiametersConjecture/Verify.lean checks axioms on those 28 explicitly listed declarations; Solution.lean and the audited proof library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 6 intentional Palomar Comparator sorry placeholders). The general conjecture for d >= 5 remains open."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -131,7 +131,7 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4.35.0 kernel checking (lake build and GrunbaumAffineDiametersConjecture/Verify.lean axiom checks on Solution.lean and the proved library, while Challenge.lean holds Palomar Comparator sorry placeholders; mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission); raw prompt and session transcripts are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4.35.0 kernel checking (lake build includes Solution.lean, which re-exports the library. GrunbaumAffineDiametersConjecture/Verify.lean queries the axioms of six declarations in Basic and 22 in Sanity, while Challenge.lean holds Palomar Comparator sorry placeholders; mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission); raw prompt and session transcripts are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
@@ -156,7 +156,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "An automated statement-fidelity assessment examined all 6 compared formal theorem statements (2 core theorems and 4 supporting corollaries/existence), all 9 core definitions in Spec.lean and Challenge.lean, and all 22 Sanity.lean declarations (6 hypothesis-satisfiability witnesses, 10 affirmative tests, and 6 negative tests), mapping and comparing the formal statements against the companion informal mathematical statements as documented in the pinned records (GrunbaumAffineDiametersConjecture/fidelity.json). Mechanically, the Lean 4.35.0 kernel (lake build and GrunbaumAffineDiametersConjecture/Verify.lean covering the 28 explicitly listed declarations: the 6 compared interfaces and 22 Sanity.lean declarations) verifies zero sorry in Solution.lean and the proof library, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+  notes: "An automated statement-fidelity assessment examined all 6 compared formal theorem statements (2 core theorems and 4 supporting corollaries/existence), all 9 core definitions in Spec.lean and Challenge.lean, and all 22 Sanity.lean declarations (6 hypothesis-satisfiability witnesses, 9 affirmative tests, 6 negative tests, and 1 further consequence, IsAffineDiameter.ne, counted in none of these classes), mapping and comparing the formal statements against the companion informal mathematical statements as documented in the pinned records (GrunbaumAffineDiametersConjecture/fidelity.json). Mechanically, the Lean 4.35.0 kernel (lake build and GrunbaumAffineDiametersConjecture/Verify.lean covering the 28 explicitly listed declarations: the 6 compared interfaces and 22 Sanity.lean declarations) verifies zero sorry in Solution.lean and the proof library, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "GrunbaumAffineDiametersConjecture"

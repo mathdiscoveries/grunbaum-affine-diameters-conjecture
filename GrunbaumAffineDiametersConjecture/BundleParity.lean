@@ -23,9 +23,10 @@ Completes Part II of the proof:
   interior via radial-bump homeomorphisms using `ContractingWith.exists_fixedPoint` and
   `exists_interior_chart`).
 * **Lemma B10:** Parity of isolated local homeomorphisms (`parity_of_isolated_local_homeos`):
-  any continuous `G : DiskBundle d → E d` mapping `∂DiskBundle d` homeomorphically to `S^{d-1}`
-  with finitely many zeros, each having a local homeomorphism onto a ball around `0`, must have
-  an odd number of zeros (`(k : ZMod 2) = 1`).
+  for `d ≥ 2`, any continuous `G : DiskBundle d → E d` mapping `∂DiskBundle d` homeomorphically
+  to `S^{d-1}` with exactly `m` zeros, which have pairwise disjoint open neighborhoods each mapped
+  homeomorphically onto one ball `ball 0 ε` with `ε > 0`, has an odd number of zeros
+  (`(m : ZMod 2) = 1`).
 * **Theorem B (`theoremB_local`, `theoremB`, `grunbaumConjecture4`):** Combining Lemmas B1–B5
   and B10 rules out `N(q) ≤ 4` on any open ball around a Minkowski center for `d ≥ 3`, settling
   Grünbaum's conjecture in dimension `4`.
@@ -78,7 +79,7 @@ theorem crossPolytope_ne_zero {d : ℕ} (u : CrossPolytope d) : u.1 ≠ 0 := by
 theorem crossPolytope_norm_pos {d : ℕ} (u : CrossPolytope d) : 0 < ‖u.1‖ :=
   norm_pos_iff.mpr (crossPolytope_ne_zero u)
 
-/-- Sign vector `±1` associated with `σ : Fin d → Bool`. -/
+/-- The sign `±1` associated with `b : Bool`: `true ↦ 1`, `false ↦ -1`. -/
 def signOfBool (b : Bool) : ℝ := if b then 1 else -1
 
 @[simp]
