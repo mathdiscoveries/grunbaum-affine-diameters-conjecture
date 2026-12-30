@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Four Affine Diameters at a Minkowski Center and Five Near It"
+  name: "Affine Diameters Near Centers"
   description: "Pure-kernel Lean 4.35 + Mathlib formalization proving 2 core theorems (theoremA, theoremB_local) and 4 supporting results (exists_minkowskiCenter, grunbaumConjecture3, theoremB, grunbaumConjecture4) — all 6 of 6 tracked interfaces unconditional (zero sorry in the proof library, zero native_decide, standard axioms only): every compact convex body K in R^d with nonempty interior has a Minkowski center; for every d >= 3, every Minkowski center lies in int K and on at least 4 distinct affine diameters (Theorem A, settling Grunbaum's interior-point conjecture for d = 3); and for every d >= 3, every open neighborhood of any Minkowski center contains an interior point on at least 5 distinct affine diameters (Theorem B, settling d = 4; the general conjecture for d >= 5 remains open). No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/grunbaum-affine-diameters-conjecture"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["52A20", "52A35"]
 
 sources:
-  - title: "Four Affine Diameters at a Minkowski Center and Five Near It"
+  - title: "Affine Diameters Near Centers"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25363433"
@@ -116,7 +116,7 @@ sources:
     type: other
     location: "Reported in Soltan, Expo. Math. 23 (2005), p. 56, reference [60]"
     relationship: independently-proves
-    note: "As reported in Soltan's 2005 survey (p. 56): every convex d-polytope has a continuum of points each on at least five affine diameters. The Lean theorem theoremB proves, by an argument that does not use the thesis, that for d >= 3 every convex body in R^d, polytopes included, has an interior point on at least five affine diameters. It gives one such point; the continuum of points is not formalized. The thesis itself was not read; the paper uses the report only for d >= 3, as a comparison for polytopes."
+    note: "As reported in Soltan's 2005 survey (p. 56): For d >= 3, every convex d-polytope has a continuum of points each on at least five affine diameters. The Lean theorem theoremB proves, by an argument that does not use the thesis, that for d >= 3 every convex body in R^d, polytopes included, has an interior point on at least five affine diameters. It gives one such point; the continuum of points is not formalized. The thesis itself was not read; the paper uses the report only for d >= 3, as a comparison for polytopes."
 
 related_formalizations: []
 

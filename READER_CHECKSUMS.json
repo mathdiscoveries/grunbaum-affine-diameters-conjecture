@@ -937,7 +937,7 @@
     },
     {
       "path": "GrunbaumAffineDiametersConjecture/receipt.json",
-      "source_sha256": "21e7f96ead2cbeba338ec7970f2030ef6e11be92a7636767ae9f0ce7bd431a24",
+      "source_sha256": "fecc983cd31b799cabe39b7bc0557ef01f1fa9ce02b545b89fd2d7681e0b882a",
       "source_lines": 2153,
       "reader_sha256": "0ac42de2657539448ea6dd54462ca96e695b727bc95035ac84f17864e3d39240",
       "reader_lines": 1952,
@@ -945,9 +945,9 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "00ee9a0e326006085a70221c9b80dd7bb27fa79f5bed6134aacac4152969aa9b",
+      "source_sha256": "38ccb894cce35de202d818870314e78543506152cec1ba52085fe7049f3609e7",
       "source_lines": 48,
-      "reader_sha256": "ded156c6caf4d2b5f81fe3eaee79e12ae4cbf585526f5a263d0ff0ab1c23d505",
+      "reader_sha256": "2f16ffb919982212983ebbea6eb8d76d778e87f24f7bd97138f6f79129f75991",
       "reader_lines": 50,
       "summary": "reader checksum note added"
     },
@@ -970,9 +970,9 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "ffa761b1c2b80373b11f3fbb6949851b7069a61c18b94620f3f829165e033b83",
+      "source_sha256": "3e3e704e8f3c1ffe83e49ff65dea8573acd5f5e62b6c231bb07afa37a29a76aa",
       "source_lines": 178,
-      "reader_sha256": "a785a1edd318e7d148a34648e700c0b8157902599687e64945879966dfacf455",
+      "reader_sha256": "164ccfbe8d815d65c2fd508964b257cd1e0e240e7dfc804ba83514f44bca23a4",
       "reader_lines": 175,
       "summary": "standalone reader metadata export; claim counts taken from the audit receipt"
     }

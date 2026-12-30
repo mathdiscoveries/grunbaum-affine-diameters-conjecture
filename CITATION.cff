@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
-title: "Four Affine Diameters at a Minkowski Center and Five Near It"
+title: "Affine Diameters Near Centers"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."
