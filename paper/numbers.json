@@ -206,7 +206,7 @@
       "ok": true
     },
     {
-      "detail": "Symmetry axis",
+      "detail": "Vertical axis",
       "name": "bipyramid_named_interior_1",
       "ok": true
     },
@@ -429,7 +429,7 @@
   "input_params": [],
   "schema": "paper-numbers-v1",
   "tables": {
-    "bipyramidRows": "Minkowski center & $(0, 0, 0)$ & $3$ & $1$ & $4$ \\\\\nSymmetry axis & $(0, 0, 1/10)$ & $3$ & $1$ & $4$ \\\\\nOff-axis ($-x$) & $(-1/10, 0, 0)$ & $3$ & $2$ & $5$ \\\\\nOff-axis ($+x$) & $(1/10, 0, 0)$ & $3$ & $2$ & $5$ \\\\\nOff-axis ($+y$) & $(0, 1/10, 0)$ & $3$ & $2$ & $5$ \\\\\nGeneric interior & $(-1/10, 1/20, 1/30)$ & $3$ & $2$ & $5$ \\\\",
+    "bipyramidRows": "Minkowski center & $(0, 0, 0)$ & $3$ & $1$ & $4$ \\\\\nVertical axis & $(0, 0, 1/10)$ & $3$ & $1$ & $4$ \\\\\nOff-axis ($-x$) & $(-1/10, 0, 0)$ & $3$ & $2$ & $5$ \\\\\nOff-axis ($+x$) & $(1/10, 0, 0)$ & $3$ & $2$ & $5$ \\\\\nOff-axis ($+y$) & $(0, 1/10, 0)$ & $3$ & $2$ & $5$ \\\\\nGeneric interior & $(-1/10, 1/20, 1/30)$ & $3$ & $2$ & $5$ \\\\",
     "simplexRows": "$2$ & $2$ & $3$ & $3$ & $3$ \\\\\n$3$ & $3$ & $4$ & $7$ & $4$ \\\\\n$4$ & $4$ & $5$ & $15$ & $5$ \\\\\n$5$ & $5$ & $6$ & $31$ & $6$ \\\\"
   },
   "values": {

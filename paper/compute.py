@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Hermetic pure-stdlib exact rational finite-example checks for Draft 1 of
-'Four Affine Diameters at a Minkowski Center and Five Near It'.
+"""Hermetic pure-stdlib exact rational finite-example checks for
+'Affine Diameters Near Centers'.
 
 Uses pure Python stdlib only (zero third-party imports; zero reads of manuscript
 or manifest files) to run finite illustrative calculations from first principles:
@@ -303,7 +303,7 @@ def _verify_bipyramid(em: Emitter):
             '$(0, 0, 0)$',
         ),
         (
-            'Symmetry axis',
+            'Vertical axis',
             (Fraction(0), Fraction(0), Fraction(1, 10)),
             '$(0, 0, 1/10)$',
         ),
@@ -371,7 +371,7 @@ def _verify_bipyramid(em: Emitter):
                 off_axis_pts.append(
                     (Fraction(sx, 20), Fraction(sy, 20), Fraction(sz, 20))
                 )
-    # Include all 8 plotted Figure 2A equatorial probes and Hero Panel B point (-1/4, 0, 0)
+    # Include all 8 plotted Figure 2B equatorial probes and Hero Panel B point (-1/4, 0, 0)
     figure_off_axis_pts = [
         (Fraction(-1, 10), Fraction(0), Fraction(0)),
         (Fraction(1, 10), Fraction(0), Fraction(0)),
